@@ -98,6 +98,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 54,Tanks,T-72B(1),Destroyed,Russia,2022-02-26,"Metolchyne, Siverskodonetsk raion","48.936789,38.600982",,Z
 140,Tanks,T-72B(1),Damaged,Russia,2022-02-26,Chernihiv oblast,,,"Cope cage, Flipped, Underwater"
 194,Tanks,T-72B1K,Destroyed,Russia,2022-02-26,"Chernihiv, Chernihiv raion","51.52994715495494,31.317462261268542",35th Separate Guards Motor Rifle Brigade,"Turretless, O, Cope cage"
+233,Tanks,T-72B Obr. 1989,Captured,Russia,2022-02-26,"Chernihiv, Chernihiv raion","51.52802,31.3362",35th Separate Guards Motor Rifle Brigade,O
 565,Tanks,T-80U,Captured,Russia,2022-02-26,"Pedorychi, Myrhorod raion","50.413412,34.288066",4th Guards Tank Division,
 596,Tanks,T-80UE-1,Captured,Russia,2022-02-26,"Trostianets, Okhtyrka raion","50.47681882595542,34.92351389461564",4th Guards Tank Division,"O, Damaged"
 824,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2022-02-26,"Rykove, Henichesk raion",,,Turretless
@@ -1018,6 +1019,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 2289,"Command posts, communication",P-230T command vehicle,Destroyed,Russia,2022-03-09,"Oleksandrivka (Tsyrkuny hromada), Kharkiv raion","50.053415,36.509090",,
 2335,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Captured,Russia,2022-03-09,"Kamianske, Vasylivka raion",,,Z
 2549,Engineering,TMM-3M2 bridge layer,Captured,Russia,2022-03-09,"Voznesensk, Voznesensk raion",,126th Separate Guards Coastal Defense Brigade,
+2668,Towed artillery,120mm 2B16 'Nona-K' howitzer,Captured,Russia,2022-03-09,"Oleksandrivka (Tsyrkuny hromada), Kharkiv raion","50.053763,36.509937",69th Guards Motor Rifle Division (ex-138th Brigade),Z
 2670,Towed artillery,120mm 2B16 'Nona-K' howitzer,Captured,Russia,2022-03-09,"Kulynychi, Kharkiv raion","50.009648,36.406769",,Z
 2955,Anti-aircraft systems,BTR-ZD 'Skrezhet',Captured,Russia,2022-03-09,"Mykolaiv, Mykolaiv raion","46.91082,32.09841",VDV (Russian Airborne Forces),Z
 3531,Transport,Ural-4320 fuel tanker,Destroyed,Russia,2022-03-09,"Ivolzhanske, Sumy raion","51.074450,34.871570",Moskva (ex-Western) Military District,
@@ -3069,8 +3071,8 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 1190,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2022-04-11,"Rubizhne, Siverskodonetsk raion","49.033917,38.352790",,
 1483,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-04-11,"Andriivka (Oskil hromada), Izium raion","49.1313,37.123",423rd Motor Rifle Regiment,"Turretless, Z"
 1633,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-04-11,"Andriivka (Oskil hromada), Izium raion","49.13133,37.12306",423rd Motor Rifle Regiment,"Z, O"
-1659,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-04-11,"Brazhkivka, Izium raion","49.049517,37.216682",20th Combined Arms Army,Turretless
-1660,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-04-11,"Brazhkivka, Izium raion","49.049828,37.216957",20th Combined Arms Army,"Z, ∆"
+1659,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-04-11,"Brazhkivka, Izium raion","49.049517,37.216682",20th Guards Combined Arms Army,Turretless
+1660,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-04-11,"Brazhkivka, Izium raion","49.049828,37.216957",20th Guards Combined Arms Army,"Z, ∆"
 2141,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2022-04-11,"Kozarovychi, Vyshhorod raion",,,V
 2593,Engineering,River link pontoon (for PMP(-M) floating bridge system),Captured,Russia,2022-04-11,Chernihiv oblast,,,
 2700,Towed artillery,122mm 2A18 D-30 howitzer,Captured,Russia,2022-04-11,"Kozarovychi, Vyshhorod raion",,,Damaged
@@ -3560,7 +3562,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 16246,Transport,KamAZ 6x6,Destroyed,Russia,2022-05-01,"Kozychevo, Yakovlevo raion","50.582371,36.226755",,
 16279,Transport,9T452 transloader (for 9K57 'Uragan'),Destroyed,Russia,2022-05-01,"Kozychevo, Yakovlevo raion","50.581846,36.225993",,
 16280,Transport,KamAZ 6x6,Destroyed,Russia,2022-05-01,"Kozychevo, Yakovlevo raion","50.581571,36.226183",,Shattered
-23187,Transport,Ural-4320,Destroyed,Russia,2022-05-01,"Ruski Tyshky, Kharkiv raion",,,"Shattered, Z, ☐"
 491,Tanks,T-80BV,Destroyed,Russia,2022-05-02,"Sulyhivka, Izium raion","49.02656820596666,37.23746365357888",,
 739,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2022-05-02,"Sulyhivka, Izium raion","49.025103,37.237853",,
 1510,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-05-02,Mykolaiv oblast,,,Turretless
@@ -4051,7 +4052,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 6100,Transport,Ural-4320,Destroyed,Russia,2022-05-20,"Komyshuvakha, Siverskodonetsk raion","48.69415,38.38437",Leningrad Military District,
 6834,Transport,KamAZ 6x6 with MM-501 armoured module,Captured,Russia,2022-05-20,Kyiv oblast,,Rosgvardiya,"V, Damaged"
 7771,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2022-05-20,"Volodymyrivka, Bakhmut raion","48.654692,38.170549",,"Turretless, Shattered"
-12465,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-05-20,"Dovhenke, Izium raion",,252nd Guards Motor Rifle Regiment,
+12465,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-05-20,"Dovhenke, Izium raion","49.018586,37.28869",252nd Guards Motor Rifle Regiment,
 17237,Infantry fighting vehicles,MT-LBVM(K),Captured,Russia,2022-05-20,Kharkiv oblast,,,Z
 20269,Transport,KamAZ 6x6,Destroyed,Russia,2022-05-20,"Komyshuvakha, Siverskodonetsk raion","48.69323,38.3847",,Flipped
 33936,Transport,KamAZ 6x6,Destroyed,Russia,2022-05-20,"Komyshuvakha, Siverskodonetsk raion","48.69548,38.38376",,O
@@ -4504,7 +4505,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 5595,Tanks,T-80BV,Destroyed,Russia,2022-06-20,"Velyka Komyshuvakha, Izium raion","49.121683,37.020528",38th Separate Guards Motor Rifle Brigade,V
 8355,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2022-06-20,"Volnovakha raion, Donetsk oblast",,810th Separate Guards Naval Infantry Brigade,"Turretless, Z"
 8369,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-06-20,"Barabashivka, Izium raion","49.122873,37.027321",38th Separate Guards Motor Rifle Brigade,
-9060,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-06-20,"Pavlivka, Volnovakha raion","47.75414,37.21661",,"Shattered, Z"
+9060,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-06-20,"Pavlivka, Volnovakha raion","47.75414,37.21661",,"Turretless, Shattered, Z"
 10215,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-06-20,"Velyka Komyshuvakha, Izium raion","49.121683,37.020528",38th Separate Guards Motor Rifle Brigade,"Turretless, Shattered, V"
 48182,Self-propelled artillery,152mm 2S5 'Giatsint-S',Destroyed,Russia,2022-06-20,"Kadiivka, Alchevsk raion","48.572507,38.646869",,"Turretless, Shattered"
 48183,Self-propelled artillery,GM-123-based vehicle,Destroyed,Russia,2022-06-20,"Kadiivka, Alchevsk raion","48.572535,38.646820",,Shattered
@@ -4569,13 +4570,13 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 5568,Tanks,T-80BV,Destroyed,Russia,2022-06-25,"Sulyhivka, Izium raion","49.014591,37.216948",,
 5569,Tanks,T-80BV,Destroyed,Russia,2022-06-25,"Sulyhivka, Izium raion","49.014513,37.215403",,Z
 5570,Tanks,Unknown tank,Damaged,Russia,2022-06-25,,,,
-5571,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2022-06-25,"Izium raion, Kharkiv oblast",,12th Guards Tank Regiment,
+5571,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2022-06-25,"Dibrivne, Izium raion","49.0076,37.2474",12th Guards Tank Regiment,
 5622,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2022-06-25,"Izium raion, Kharkiv oblast",,26th Guards Tank Regiment,Z
 6319,Tanks,T-64A,Destroyed,Russia,2022-06-25,Luhansk oblast,,3rd Guards Combined Arms Army (ex-2nd Army Corps LNR),
 6498,Engineering,BREM-D armoured recovery vehicle,Captured,Russia,2022-06-25,Mykolaiv oblast,,,
 7162,Tanks,T-64BV,Destroyed,Russia,2022-06-25,"Purdivka, Siverskodonetsk raion","48.983429,38.553946",4th Separate Motor Rifle Brigade (ex-LNR),
 10518,Engineering,IMR-2(M) combat engineering vehicle,Destroyed,Russia,2022-06-25,"Yarova, Kramatorsk raion","49.06461,37.63412",,
-17624,Transport,Ural-43206,Destroyed,Russia,2022-06-25,Kharkiv oblast,,,
+17624,Transport,Ural-43206,Destroyed,Russia,2022-06-25,"Dibrivne, Izium raion","49.007193,37.247683",,
 17831,Infantry fighting vehicles,BMD-4M,Destroyed,Russia,2022-06-25,,,VDV (Russian Airborne Forces),"Turretless, Shattered, O"
 29924,"Command posts, communication",R-149MA1 command and staff vehicle,Destroyed,Russia,2022-06-25,Kharkiv oblast,,,
 5590,Tanks,T-72*,Destroyed,Russia,2022-06-26,"Mala Seidemynukha, Beryslav raion","47.150386,33.022728",,
@@ -4637,6 +4638,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 8743,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2022-06-30,"Myrna Dolyna, Siverskodonetsk raion","48.80216,38.49635",,
 10685,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2022-06-30,"Kamianka, Izium raion","49.120649,37.300967",,
 12842,Tanks,T-72*,Destroyed,Russia,2022-06-30,"Toshkivka, Siverskodonetsk raion","48.78791,38.5122",,Turretless
+13758,Transport,Unknown truck,Destroyed,Russia,2022-06-30,"Mykilske, Volnovakha raion","47.75804,37.30225",,
 14776,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-06-30,East Ukraine,,,Z
 14814,Towed artillery,152mm 2A65 'Msta-B' howitzer,Destroyed,Russia,2022-06-30,"Doslidne, Kherson raion","46.64871,32.24120",,
 22337,Transport,KamAZ 4x4,Destroyed,Russia,2022-06-30,"Komyshatka, Horlivka raion","48.214028,38.356849",,KUNG
@@ -4665,7 +4667,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 5785,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2022-07-02,"Vovchoiarivka, Siverskodonetsk raion","48.830011,38.315390",55th Separate Mountain Motor Rifle Brigade,"O, PL-1, ⧸"
 5786,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2022-07-02,"Vovchoiarivka, Siverskodonetsk raion","48.829996,38.314724",55th Separate Mountain Motor Rifle Brigade,"O, PL-1, ⧸, Additional armour"
 5787,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2022-07-02,"Vovchoiarivka, Siverskodonetsk raion","48.830052,38.314376",55th Separate Mountain Motor Rifle Brigade,"Turretless, PL-1"
-5789,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-07-02,,,,"Turretless, Shattered"
 5811,Anti-aircraft systems,Ural-4320 with ZU-23 AA gun,Destroyed,Russia,2022-07-02,"Arkhanhelske, Beryslav raion","47.43358096150739,33.418513052629095",,Z
 5827,Tanks,T-80BV,Destroyed,Russia,2022-07-02,"Spirne, Bakhmut raion","48.790785,38.252025",,Z
 5842,Infantry fighting vehicles,BMP-1AM 'Basurmanin',Destroyed,Russia,2022-07-02,"Vovchoiarivka, Siverskodonetsk raion","48.817891,38.318105",,
@@ -5337,7 +5338,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 18060,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2022-08-30,East Ukraine,,,Turretless
 20625,Infantry mobility vehicles,Iveco LMV,Damaged,Russia,2022-08-30,,,,Z
 1564,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-08-31,"Ivanivka, Beryslav raion","47.475082,33.386086",11th Separate Guards Air Assault Brigade,"Z, ⧸, Additional armour"
-7738,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-08-31,South Ukraine,,,V
 7739,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-08-31,East Ukraine,,,"Turretless, Z"
 7743,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2022-08-31,"Rivnopil (Velyka Novosilka hromada), Volnovakha raion","47.794909,36.683515",,
 7744,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2022-08-31,,,,"Turretless, Shattered"
@@ -5351,6 +5351,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 8867,Transport,Ural-4320,Destroyed,Russia,2022-08-31,"Bilohorivka, Siverskodonetsk raion","48.920705,38.25018",,
 9793,"Command posts, communication",R-149MA1 command and staff vehicle,Destroyed,Russia,2022-08-31,"Dovhenke, Izium raion","49.022533,37.324247",,
 11472,Anti-aircraft systems,MT-LBVM(K) with ZU-23 AA gun,Destroyed,Russia,2022-08-31,"Neskuchne, Volnovakha raion","47.81620,36.79317",,
+12021,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-08-31,Kherson oblast,,,"Turretless, V"
 12240,Tanks,T-72B(1),Captured,Russia,2022-08-31,,,,V
 12696,Infantry fighting vehicles,BMP-3 Obr. 2020,Destroyed,Russia,2022-08-31,Kharkiv oblast,,,"Turretless, Shattered"
 12824,Engineering,BREM-1(M) armoured recovery vehicle,Destroyed,Russia,2022-08-31,"Konotop raion, Sumy oblast",,,
@@ -5728,7 +5729,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 8281,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-09-11,"Izium, Izium raion",,488th Motor Rifle Regiment,
 8283,Infantry fighting vehicles,MT-LB(V),Captured,Russia,2022-09-11,Kherson oblast,,,Z
 8284,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-09-11,Kharkiv oblast,,,"Z, ☐"
-8285,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-09-11,"Arkhanhelske, Beryslav raion","47.432778,33.417556",,Z
 8288,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-09-11,"Izium, Izium raion","49.23864,37.22776",252nd Guards Motor Rifle Regiment,Z
 8289,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-09-11,Kharkiv oblast,,2nd Guards Motor Rifle Division,
 8291,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-09-11,Kharkiv oblast,,15th Guards Motor Rifle Regiment,PL-1
@@ -5820,7 +5820,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 8381,Tanks,T-72B(1),Captured,Russia,2022-09-12,"Izium, Izium raion","49.18869,37.25413",237th Guards Tank Regiment,Damaged
 8382,Tanks,T-72B(1),Captured,Russia,2022-09-12,"Izium, Izium raion","49.18856,37.25377",237th Guards Tank Regiment,Z
 8383,Infantry fighting vehicles,MT-LB(V),Captured,Russia,2022-09-12,"Izium, Izium raion","49.18872,37.25407",237th Guards Tank Regiment,"Z, ☐, Improvised"
-8384,"Ambulances, medical vehicles",MT-LB(V) ambulance,Destroyed,Russia,2022-09-12,"Izium, Izium raion","49.18868,37.25401",20th Combined Arms Army,"Z, ☐"
+8384,"Ambulances, medical vehicles",MT-LB(V) ambulance,Destroyed,Russia,2022-09-12,"Izium, Izium raion","49.18868,37.25401",20th Guards Combined Arms Army,"Z, ☐"
 8385,Anti-aircraft systems,MT-LB(V) with ZU-23 AA gun,Captured,Russia,2022-09-12,"Izium, Izium raion","49.18865,37.25447",752nd Motor Rifle Regiment,"Z, ☐"
 8386,Infantry fighting vehicles,MT-LB(V),Captured,Russia,2022-09-12,"Izium, Izium raion","49.18854,37.25425",237th Guards Tank Regiment,"Z, ☐"
 8387,Infantry fighting vehicles,MT-LB(V),Captured,Russia,2022-09-12,"Izium, Izium raion","49.18856,37.25416",237th Guards Tank Regiment,Z
@@ -5858,11 +5858,11 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 8438,Infantry fighting vehicles,BTR-82A(M),Captured,Russia,2022-09-12,"Izium, Izium raion","49.193027,37.250042",752nd Motor Rifle Regiment,
 8439,Engineering,KMV-10V crane,Captured,Russia,2022-09-12,"Izium, Izium raion","49.191966,37.249619",752nd Motor Rifle Regiment,"Z, ☐"
 8440,Towed artillery,152mm 2A65 'Msta-B' howitzer,Captured,Russia,2022-09-12,"Izium, Izium raion","49.192027,37.249980",752nd Motor Rifle Regiment,
-8442,Infantry mobility vehicles,GAZ-233014 'Tigr',Captured,Russia,2022-09-12,"Izium, Izium raion",,20th Combined Arms Army,"Z, ☐"
+8442,Infantry mobility vehicles,GAZ-233014 'Tigr',Captured,Russia,2022-09-12,"Izium, Izium raion",,20th Guards Combined Arms Army,"Z, ☐"
 8443,"Command posts, communication",R-166-0.5 'Artek' radio station based on BTR-80,Destroyed,Russia,2022-09-12,"Balakliia, Izium raion","49.45795,36.90473",,
 8444,Transport,KamAZ 6x6,Destroyed,Russia,2022-09-12,"Balakliia, Izium raion","49.4579,36.90465",,
 8445,Transport,KamAZ 6x6,Destroyed,Russia,2022-09-12,"Balakliia, Izium raion","49.45797,36.90482",,
-8448,Engineering,IMR-2(M) combat engineering vehicle,Captured,Russia,2022-09-12,"Izium, Izium raion",,20th Combined Arms Army,"Z, ☐"
+8448,Engineering,IMR-2(M) combat engineering vehicle,Captured,Russia,2022-09-12,"Izium, Izium raion",,20th Guards Combined Arms Army,"Z, ☐"
 8449,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Captured,Russia,2022-09-12,"Izium, Izium raion",,,
 8450,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Captured,Russia,2022-09-12,"Izium, Izium raion",,,
 8452,Towed artillery,152mm 2A65 'Msta-B' howitzer,Destroyed,Russia,2022-09-12,"Ilchenkove, Polohy raion","47.389139,35.827889",,
@@ -5870,7 +5870,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 8455,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Captured,Russia,2022-09-12,"Izium, Izium raion",,275th Guards Self-Propelled Artillery Regiment,Z
 8459,Transport,GAZ-66,Captured,Russia,2022-09-12,Kharkiv oblast,,,"Z, ☐, KUNG"
 8461,Rocket and missile artillery,122mm 2B5 BM-21 (for 9K51 'Grad'),Captured,Russia,2022-09-12,Kharkiv oblast,,,Z
-8462,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Captured,Russia,2022-09-12,"Nova Husarivka, Izium raion","49.388923,36.885403",20th Combined Arms Army,Damaged
+8462,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Captured,Russia,2022-09-12,"Nova Husarivka, Izium raion","49.388923,36.885403",20th Guards Combined Arms Army,Damaged
 8463,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Captured,Russia,2022-09-12,Kharkiv oblast,,,"Z, Damaged, ☐"
 8464,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Captured,Russia,2022-09-12,"Izium, Izium raion","49.174603,37.277642",15th Guards Motor Rifle Regiment,Z
 8465,Rocket and missile artillery,220mm BM-1 (for TOS-1A 'Solntsepek'),Destroyed,Russia,2022-09-12,"Izium, Izium raion","49.191949,37.259232",,"Turretless, Shattered, Z, ☐"
@@ -6254,7 +6254,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 9037,Infantry fighting vehicles,MT-LBVM(K),Captured,Russia,2022-09-20,"Izium, Izium raion",,237th Guards Tank Regiment,Z
 9047,Transport,Ural-4320 fuel tanker,Destroyed,Russia,2022-09-20,"Izium, Izium raion","49.232535,37.253637",,Shattered
 9048,Transport,KamAZ 6x6 fuel tanker,Destroyed,Russia,2022-09-20,"Izium, Izium raion","49.232572,37.253580",,
-9096,Transport,GAZ-66,Captured,Russia,2022-09-20,Kharkiv oblast,,20th Combined Arms Army,"Z, KUNG"
+9096,Transport,GAZ-66,Captured,Russia,2022-09-20,Kharkiv oblast,,20th Guards Combined Arms Army,"Z, KUNG"
 9131,Infantry fighting vehicles,MT-LBVM(K),Captured,Russia,2022-09-20,Kharkiv oblast,,69th Guards Motor Rifle Division (ex-138th Brigade),Z
 9157,Tanks,T-72B(1),Destroyed,Russia,2022-09-20,"Dovhenke, Izium raion",,,Turretless
 9324,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2022-09-20,"Kamianka, Izium raion",,,
@@ -6633,7 +6633,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 10525,"Command posts, communication",R-149MA1 command and staff vehicle,Destroyed,Russia,2022-10-02,"Kamianka, Izium raion","49.12492,37.30193",,"Z, V"
 10585,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2022-10-02,"Yampil, Kramatorsk raion",,35th Separate Guards Motor Rifle Brigade,O
 10721,"Command posts, communication",R-149MA3 command and staff vehicle,Destroyed,Russia,2022-10-02,"Oskil, Izium raion",,15th Guards Motor Rifle Regiment,"Turretless, Z"
-10808,"Ambulances, medical vehicles",MT-LB(V) ambulance,Captured,Russia,2022-10-02,East Ukraine,,20th Combined Arms Army,"Z, ☐"
+10808,"Ambulances, medical vehicles",MT-LB(V) ambulance,Captured,Russia,2022-10-02,East Ukraine,,20th Guards Combined Arms Army,"Z, ☐"
 11090,Infantry fighting vehicles,BTR-82A(M),Captured,Russia,2022-10-02,"Izium raion, Kharkiv oblast",,,
 11646,Infantry fighting vehicles,MT-LBVM(K),Destroyed,Russia,2022-10-02,Kherson oblast,,34th Separate Mountain Motor Rifle Brigade,"Turretless, Z, ▲"
 11890,Infantry fighting vehicles,BMD-2,Destroyed,Russia,2022-10-02,"Kherson airport (Chornobaivka), Chornobaivka",,VDV (Russian Airborne Forces),Turretless
@@ -6748,7 +6748,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 9757,Tanks,T-80BV,Captured,Russia,2022-10-05,"Kramatorsk raion, Donetsk oblast",,10th Guards Tank Regiment,Damaged
 9759,Anti-aircraft systems,MT-LB(V) with ZU-23 AA gun,Captured,Russia,2022-10-05,East Ukraine,,,"V, Improvised"
 9761,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-10-05,Kherson oblast,,,V
-9762,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-10-05,"Borova, Izium raion",,,PL-1
+9762,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-10-05,"Borova, Izium raion",,,"Turretless, PL-1"
 9765,Infantry fighting vehicles,BMP-2M 'Berezhok',Captured,Russia,2022-10-05,Kherson oblast,,,V
 9767,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2022-10-05,East Ukraine,,,
 9769,Infantry fighting vehicles,BTR-82A(M),Captured,Russia,2022-10-05,East Ukraine,,,O
@@ -6768,7 +6768,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 9865,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2022-10-05,"Yampil, Kramatorsk raion",,,O
 9890,Anti-aircraft systems,MT-LB(V) with ZU-23 AA gun,Captured,Russia,2022-10-05,Kherson oblast,,,Z
 10231,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2022-10-05,"Shevchenkivka, Beryslav raion","47.317194,33.875833",,Z
-10293,Transport,2F510A transport vehicle (for 2S12 'Sani' mortar),Captured,Russia,2022-10-05,East Ukraine,,20th Combined Arms Army,Z
+10293,Transport,2F510A transport vehicle (for 2S12 'Sani' mortar),Captured,Russia,2022-10-05,East Ukraine,,20th Guards Combined Arms Army,Z
 10308,Anti-tank systems,9P149 combat vehicle (for 9K114 'Shturm-S'),Destroyed,Russia,2022-10-05,"Ruski Tyshky, Kharkiv raion",,9th Guards Artillery Brigade,"Z, ☐"
 10718,Tanks,T-80U,Captured,Russia,2022-10-05,Kharkiv oblast,,,
 10784,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-10-05,Kherson oblast,,,⧸
@@ -7062,7 +7062,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 10310,Towed artillery,152mm 2A65 'Msta-B' howitzer,Captured,Russia,2022-10-14,Kharkiv oblast,,237th Guards Tank Regiment,
 10341,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-10-14,East Ukraine,,72nd Separate Motor Rifle Brigade,Z
 10515,Tanks,T-80BVM,Captured,Russia,2022-10-14,Kherson oblast,,,V
-10819,Anti-tank systems,9P149 combat vehicle (for 9K114 'Shturm-S'),Captured,Russia,2022-10-14,"Kamianka, Izium raion","49.12515,37.30217",20th Combined Arms Army,"Z, ☐"
+10819,Anti-tank systems,9P149 combat vehicle (for 9K114 'Shturm-S'),Captured,Russia,2022-10-14,"Kamianka, Izium raion","49.12515,37.30217",20th Guards Combined Arms Army,"Z, ☐"
 11854,Self-propelled artillery,152mm 2S3(M) 'Akatsiya',Destroyed,Russia,2022-10-14,"Davydiv Brid, Beryslav raion","47.237806,33.188444",37th Separate Guards Motor Rifle Brigade,V
 12550,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2022-10-14,"Nova Tarasivka, Kupiansk raion","49.656083,37.970139",,
 10301,Infantry fighting vehicles,BTR-70M,Captured,Russia,2022-10-15,,,,Z
@@ -7173,7 +7173,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 10838,"Command posts, communication",R-149MA1 command and staff vehicle,Destroyed,Russia,2022-10-20,"Sereda, Shebekino raion","50.240472,36.618589",,
 10839,Tanks,T-72B3,Destroyed,Russia,2022-10-20,"Sereda, Shebekino raion","50.240411,36.618678",,Turretless
 11063,"Command posts, communication",BMD-1KSh-A command and staff vehicle,Destroyed,Russia,2022-10-20,Mykolaiv oblast,,VDV (Russian Airborne Forces),
-12679,Transport,KamAZ 6x6 water tanker,Destroyed,Russia,2022-10-20,"Lyman, Kramatorsk raion",,20th Combined Arms Army,"Z, ∆"
+12679,Transport,KamAZ 6x6 water tanker,Destroyed,Russia,2022-10-20,"Lyman, Kramatorsk raion",,20th Guards Combined Arms Army,"Z, ∆"
 13425,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-10-20,East Ukraine,,,Z
 13714,Drones,Ptero-G0 'Kartograf' reconnaissance UAV,Destroyed,Russia,2022-10-20,,,,Shattered
 17445,Transport,Ural-4320,Destroyed,Russia,2022-10-20,"Sereda, Shebekino raion","50.24035,36.61845",,
@@ -7326,7 +7326,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 10986,Tanks,T-80BV,Destroyed,Russia,2022-10-29,"Mykolaivka Druha, Bakhmut raion","48.45944,38.00532",,Turretless
 10988,Self-propelled artillery,122mm 2S1 'Gvozdika',Destroyed,Russia,2022-10-29,Kherson oblast,,,V
 10989,Tanks,T-80BV,Destroyed,Russia,2022-10-29,"Yahidne, Kupiansk raion","49.659667,37.926472",26th Guards Tank Regiment,"Turretless, Shattered"
-10990,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-10-29,"Chervonopopivka, Siverskodonetsk raion","49.09932,38.08816",,
+10990,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-10-29,"Chervonopopivka, Siverskodonetsk raion","49.09932,38.08816",,Turretless
 11004,Infantry fighting vehicles,MT-LB(V),Captured,Russia,2022-10-29,Kharkiv oblast,,,Z
 11005,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-10-29,"Balka Zhuravka (Nevske), Svatove raion",,252nd Guards Motor Rifle Regiment,
 11006,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-10-29,"Balka Zhuravka (Nevske), Svatove raion",,,
@@ -7350,7 +7350,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 11071,Transport,Ural-4320,Destroyed,Russia,2022-10-30,"Orlianka, Kupiansk raion","49.683972,37.927306",,
 11075,Transport,KamAZ 6x6 fuel tanker,Destroyed,Russia,2022-10-30,"Dzhankoi raion, Crimea",,,
 11197,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2022-10-30,"Opytne, Pokrovsk raion","48.08808,37.70366",,Z
-11302,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-10-30,"Izium raion, Kharkiv oblast",,20th Combined Arms Army,
+11302,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-10-30,"Izium raion, Kharkiv oblast",,20th Guards Combined Arms Army,
 11372,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2022-10-30,"Kamianka (Ocheretyne hromada), Pokrovsk raion","48.17624,37.79730",,"Turretless, Z, Stuhna"
 12451,Tanks,T-62M,Destroyed,Russia,2022-10-30,"Liubymivka, Beryslav raion",,,Z
 12452,Tanks,T-62M,Destroyed,Russia,2022-10-30,"Liubymivka, Beryslav raion",,,Z
@@ -7566,7 +7566,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 12022,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-11-10,"Bruskynske, Beryslav raion","47.161250,33.201083",,Turretless
 12066,Transport,2F510A transport vehicle (for 2S12 'Sani' mortar),Destroyed,Russia,2022-11-10,"Myroliubivka, Beryslav raion",,,O
 12073,Infantry fighting vehicles,BMD-2,Destroyed,Russia,2022-11-10,Kherson oblast,,VDV (Russian Airborne Forces),"Turretless, Shattered"
-12298,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-11-10,"Dovhenke, Izium raion",,20th Combined Arms Army,
+12298,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-11-10,"Dovhenke, Izium raion",,20th Guards Combined Arms Army,
 12316,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2022-11-10,Kherson oblast,,,"Turretless, Shattered, V"
 12357,Tanks,T-72B3,Destroyed,Russia,2022-11-10,"Maksymivka, Mykolaiv raion","46.966412,32.481516",,
 12831,Transport,KamAZ 6x6,Destroyed,Russia,2022-11-10,"Polohy raion, Zaporizhzhia oblast",,,
@@ -7608,7 +7608,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 11574,Towed artillery,120mm 2B16 'Nona-K' howitzer,Captured,Russia,2022-11-11,Kharkiv oblast,,,
 11715,Drones,'Orlan-10 Moskit' electronic warfare UAV,Captured,Russia,2022-11-11,,,,
 11860,Transport,2F510A transport vehicle (for 2S12 'Sani' mortar),Destroyed,Russia,2022-11-11,Kherson oblast,,,"V, Additional armour"
-12021,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2022-11-11,Kherson oblast,,,"Turretless, V"
 12251,Infantry fighting vehicles,MT-LBVM(K),Destroyed,Russia,2022-11-11,Kherson oblast,,,Z
 12563,Transport,2F510A transport vehicle (for 2S12 'Sani' mortar),Destroyed,Russia,2022-11-11,"Borozenske, Beryslav raion",,,
 18596,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2022-11-11,,,,"Turretless, Shattered"
@@ -7724,7 +7723,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 11726,Towed artillery,152mm 2A36 'Giatsint-B' field gun,Captured,Russia,2022-11-15,"Dudchany, Beryslav raion",,,
 11746,Tanks,T-72B(1),Destroyed,Russia,2022-11-15,"Bruskynske, Beryslav raion",,,O
 11749,Infantry fighting vehicles,MT-LB(V),Captured,Russia,2022-11-15,Kherson oblast,,30th Separate Reconnaissance Battalion,O
-11751,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-11-15,East Ukraine,,20th Combined Arms Army,Z
+11751,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-11-15,East Ukraine,,20th Guards Combined Arms Army,Z
 11754,"Command posts, communication",1V119 'Reostat' artillery command vehicle,Captured,Russia,2022-11-15,"Soldatske, Kherson raion","46.767861,32.250694",1141st Guards Artillery Regiment,Z
 11757,Self-propelled artillery,152mm 2S3(M) 'Akatsiya',Captured,Russia,2022-11-15,"Beryslav raion, Kherson oblast",,,"V, Damaged"
 11759,Transport,GAZ-66,Destroyed,Russia,2022-11-15,"Kalynivske, Beryslav raion","47.098071,33.040898",,V
@@ -7842,7 +7841,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 11919,Transport,Gorets-395800,Destroyed,Russia,2022-11-21,"Rubizhne, Siverskodonetsk raion","49.039444,38.364472",Rosgvardiya,
 11922,Infantry fighting vehicles,BMP-2(K),Captured,Russia,2022-11-21,"Izium raion, Kharkiv oblast",,,"Z, O, V, Damaged"
 11947,Transport,Ural-43206,Destroyed,Russia,2022-11-21,"Yampil, Kramatorsk raion",,,
-11979,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-11-21,East Ukraine,,20th Combined Arms Army,
+11979,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2022-11-21,East Ukraine,,20th Guards Combined Arms Army,
 12678,"Command posts, communication",APE-5 command post,Destroyed,Russia,2022-11-21,"Kherson airport (Chornobaivka), Chornobaivka","46.671862,32.510435",,KUNG
 13050,Transport,Ural-4320,Destroyed,Russia,2022-11-21,"Borozenske, Beryslav raion",,,Shattered
 11941,Infantry fighting vehicles,MT-LBVM(K),Captured,Russia,2022-11-22,Kharkiv oblast,,,Z
@@ -8264,9 +8263,9 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 12589,Engineering,BREM-K armoured recovery vehicle,Captured,Russia,2022-12-13,Kharkiv oblast,,752nd Motor Rifle Regiment,"Z, Damaged"
 12590,Transport,Ural-4320,Destroyed,Russia,2022-12-13,Kharkiv oblast,,488th Motor Rifle Regiment,
 12591,Transport,2F510A transport vehicle (for 2S12 'Sani' mortar),Captured,Russia,2022-12-13,Kharkiv oblast,,488th Motor Rifle Regiment,"Z, Damaged"
-12592,Transport,KamAZ 6x6,Destroyed,Russia,2022-12-13,Kharkiv oblast,,20th Combined Arms Army,V
-12593,Transport,KamAZ 6x6,Destroyed,Russia,2022-12-13,Kharkiv oblast,,20th Combined Arms Army,V
-12594,Transport,KamAZ 6x6,Destroyed,Russia,2022-12-13,Kharkiv oblast,,20th Combined Arms Army,Z
+12592,Transport,KamAZ 6x6,Destroyed,Russia,2022-12-13,Kharkiv oblast,,20th Guards Combined Arms Army,V
+12593,Transport,KamAZ 6x6,Destroyed,Russia,2022-12-13,Kharkiv oblast,,20th Guards Combined Arms Army,V
+12594,Transport,KamAZ 6x6,Destroyed,Russia,2022-12-13,Kharkiv oblast,,20th Guards Combined Arms Army,Z
 12604,Engineering,MDK-3 trench-digging vehicle,Damaged,Russia,2022-12-13,"Zaimishche, Klintsy okrug","52.717500,32.272260",144th Guards Motor Rifle Division,Flipped
 12611,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2022-12-13,"Varvarivka, Siverskodonetsk raion",,,Z
 13426,Infantry fighting vehicles,MT-LBM 6MB,Captured,Russia,2022-12-13,Kherson oblast,,,Z
@@ -8651,7 +8650,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 13743,Infantry fighting vehicles,BTR-80,Damaged,Russia,2023-01-30,"Novoselivske, Svatove raion",,,
 13752,Infantry fighting vehicles,MT-LBVM(K),Destroyed,Russia,2023-01-30,"Bilohorivka, Siverskodonetsk raion","48.95491,38.24446",,
 13756,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2023-01-30,"Vesele (Ocheretyne hromada), Pokrovsk raion","48.193371,37.772235",,
-13758,Transport,Unknown truck,Destroyed,Russia,2023-01-30,"Mykilske, Volnovakha raion","47.75804,37.30225",,
 14253,Infantry fighting vehicles,BMD-2,Destroyed,Russia,2023-01-30,Kherson oblast,,VDV (Russian Airborne Forces),"Turretless, Shattered"
 16020,Drones,ZALA Z-16 (421-16Е) reconnaissance UAV,Destroyed,Russia,2023-01-30,,,,Shattered
 27352,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2023-01-30,Kharkiv oblast,,69th Guards Motor Rifle Division (ex-138th Brigade),
@@ -8849,8 +8847,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 14107,Tanks,T-72B3,Damaged,Russia,2023-02-14,,,,"O, V"
 14111,Infantry fighting vehicles,MT-LB(V),Damaged,Russia,2023-02-14,"Shevchenko (Vuhledar hromada), Volnovakha raion","47.73286,37.15704",,
 14116,Infantry fighting vehicles,BMP-1(P),Damaged,Russia,2023-02-14,"Bilohorivka, Bakhmut raion","48.746806,38.200222",,
-14117,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-02-14,"Avdiivka, Pokrovsk raion",,,
-14118,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-02-14,"Avdiivka, Pokrovsk raion",,,
 14122,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2023-02-14,Donetsk oblast,,,
 14124,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2023-02-14,"Vuhledar, Volnovakha raion","47.771004,37.236941",55th Guards Naval Infantry Division (ex-155th Brigade),"Turretless, V, Cope cage"
 14128,Airplanes,Su-24M strike aircraft,Damaged,Russia,2023-02-14,"Bakhmut, Bakhmut raion",,Wagner PMC,
@@ -8951,7 +8947,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 14365,Towed artillery,152mm 2A36 'Giatsint-B' field gun,Destroyed,Russia,2023-02-23,Kherson oblast,,,
 14366,Towed artillery,152mm 2A36 'Giatsint-B' field gun,Destroyed,Russia,2023-02-23,Kherson oblast,,,
 14367,Towed artillery,152mm 2A36 'Giatsint-B' field gun,Destroyed,Russia,2023-02-23,Kherson oblast,,,
-14368,Transport,Ural-4320,Destroyed,Russia,2023-02-23,Luhansk oblast,,,
 14398,Tanks,T-80BV,Destroyed,Russia,2023-02-23,"Sukhanove, Beryslav raion",,,"Turretless, Shattered"
 14399,Tanks,Unknown tank,Destroyed,Russia,2023-02-23,"Novobakhmutivka (Novobakhmutivka rada), Pokrovsk raion","48.256056,37.800056",,
 14401,Infantry fighting vehicles,BMP-3 Obr. 2020,Captured,Russia,2023-02-23,"Peremoha (Pobieda), Pokrovsk raion","47.915944,37.471667",,"V, Damaged"
@@ -9565,8 +9560,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 16122,Anti-aircraft systems,9A331M TLAR (for 9K332 'Tor-M2'),Destroyed,Russia,2023-04-25,,,,
 15822,Anti-aircraft systems,5P85SD or SM TEL (for S-300 PMU(-1)),Destroyed,Russia,2023-04-26,Russia,,,
 15848,Transport,Ural-4320,Destroyed,Russia,2023-04-26,Luhansk oblast,,,
-15850,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2023-04-26,Luhansk oblast,,,Turretless
-15852,Transport,Ural-4320,Damaged,Russia,2023-04-26,Luhansk oblast,,,
+15852,Transport,Ural-4320,Damaged,Russia,2023-04-26,"Dibrova, Siverskodonetsk raion","49.02421851408266,38.06745447680571",,
 15853,Tanks,T-80BV,Destroyed,Russia,2023-04-26,"Nevelske, Pokrovsk raion","48.054697,37.593616",,"Turretless, Cope cage"
 15854,Tanks,T-72B3,Destroyed,Russia,2023-04-26,"Nevelske, Pokrovsk raion","48.054628,37.593219",,"Turretless, Mine plow/roller"
 15856,Tanks,T-72B(1),Destroyed,Russia,2023-04-26,"Nevelske, Pokrovsk raion","48.054858,37.593402",,"Turretless, Shattered, Cope cage"
@@ -9633,7 +9627,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 16050,Drones,Ptero-G0 'Kartograf' reconnaissance UAV,Destroyed,Russia,2023-05-03,Dnipropetrovsk oblast,,,
 16051,Anti-aircraft systems,9A33BM TELAR (for 9K33M3 'Osa-AKM'),Damaged,Russia,2023-05-03,"Donetsk, Donetsk raion","48.067327,37.773889",,Loitering
 16076,Drones,Supercam S350 reconnaissance UAV,Captured,Russia,2023-05-03,East Ukraine,,,
-16136,Anti-tank systems,9P149 combat vehicle (for 9K114 'Shturm-S'),Destroyed,Russia,2023-05-03,Kharkiv oblast,,20th Combined Arms Army,"Z, ⧸"
+16136,Anti-tank systems,9P149 combat vehicle (for 9K114 'Shturm-S'),Destroyed,Russia,2023-05-03,Kharkiv oblast,,20th Guards Combined Arms Army,"Z, ⧸"
 16030,Tanks,T-90M 'Proryv',Destroyed,Russia,2023-05-04,"Bakhmut, Bakhmut raion","48.575426,37.973515",,"Turretless, Shattered"
 16046,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2023-05-04,"Myrne (Orikhiv hromada), Polohy raion","47.477944,35.614444",,Z
 16102,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2023-05-04,"Hryhorivka (Chasiv Yar hromada), Bakhmut raion","48.65140,37.88616",,Turretless
@@ -9758,7 +9752,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 16545,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2023-05-17,East Ukraine,,,V
 19039,Tanks,T-72B Obr. 1989,Destroyed,Russia,2023-05-17,Kharkiv oblast,,,Turretless
 19090,Drones,'Orlan-10' reconnaissance UAV,Captured,Russia,2023-05-17,,,,
-19626,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2023-05-17,"Chervonopopivka, Siverskodonetsk raion","49.10385,38.10569",20th Combined Arms Army,"Turretless, Z, O, V"
+19626,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2023-05-17,"Chervonopopivka, Siverskodonetsk raion","49.10385,38.10569",20th Guards Combined Arms Army,"Turretless, Z, O, V"
 16418,Drones,ZALA Z-16 (421-16Е) reconnaissance UAV,Captured,Russia,2023-05-18,"Bakhmut raion, Donetsk oblast",,,
 16434,Drones,'Orlan-10' reconnaissance UAV,Destroyed,Russia,2023-05-18,Kherson oblast,,,Shattered
 16452,Tanks,Unknown tank,Destroyed,Russia,2023-05-18,"Hola Prystan, Skadovsk raion","46.50741,32.51208",,Turretless
@@ -9830,8 +9824,8 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 16626,Transport,KamAZ 6x6,Damaged,Russia,2023-05-23,"Klishchiivka, Bakhmut raion",,,
 16627,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2023-05-23,"Klishchiivka, Bakhmut raion",,,
 17611,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2023-05-23,"Klishchiivka, Bakhmut raion","48.50343,37.93291",,
-19518,Infantry fighting vehicles,BTR-70M,Destroyed,Russia,2023-05-23,"Klynove, Bakhmut raion",,,"Turretless, Z"
-19520,Transport,KamAZ 6x6,Destroyed,Russia,2023-05-23,"Klynove, Bakhmut raion",,,Shattered
+19518,Infantry fighting vehicles,BTR-70M,Destroyed,Russia,2023-05-23,"Molodizhne, Alchevsk raion","48.632382,38.455861",,"Turretless, Z"
+19520,Transport,KamAZ 6x6,Destroyed,Russia,2023-05-23,"Molodizhne, Alchevsk raion","48.632499,38.455766",,Shattered
 20131,Engineering,KS-45719-7M crane,Destroyed,Russia,2023-05-23,"Siverskodonetsk raion, Luhansk oblast",,,
 16556,Towed artillery,152mm 2A65 'Msta-B' howitzer,Destroyed,Russia,2023-05-24,"Bakhmut raion, Donetsk oblast",,,
 16560,Infantry fighting vehicles,BMP-1(P),Captured,Russia,2023-05-24,,,,"Z, ☐"
@@ -9899,7 +9893,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 15678,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-05-31,"Mykilske, Volnovakha raion","47.77233,37.29374",,Turretless
 16606,Tanks,T-80BV,Destroyed,Russia,2023-05-31,"Avdiivka, Pokrovsk raion","48.10411,37.77708",,"Turretless, Shattered"
 16665,Transport,UAZ-452,Destroyed,Russia,2023-05-31,"Bakhmut, Bakhmut raion","48.590526,37.962328",,
-16739,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-05-31,,,,Turretless
 16786,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-05-31,"Serebrianka reserve, Siverskodonetsk raion","48.975960,38.144894",,
 17195,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2023-05-31,"Blahodatne (Velyka Novosilka hromada), Volnovakha raion",,55th Guards Naval Infantry Division (ex-155th Brigade),Turretless
 17492,Infantry fighting vehicles,BTR-80 or -82,Destroyed,Russia,2023-05-31,"Vuhledar, Volnovakha raion","47.75467,37.27364",,Turretless
@@ -10457,7 +10450,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 18013,Engineering,BREM-1(M) armoured recovery vehicle,Destroyed,Russia,2023-07-14,"Staromaiorske, Volnovakha raion","47.739590,36.759709",,
 18014,Anti-aircraft systems,9A331M TLAR (for 9K332 'Tor-M2'),Destroyed,Russia,2023-07-14,"Vesele (Molochansk hromada), Polohy raion","47.173222,35.725611",,
 18037,Tanks,T-80B,Destroyed,Russia,2023-07-14,"Berkhivka, Bakhmut raion","48.642194,37.959611",,Turretless
-18038,Tanks,T-72B Obr. 2022,Damaged,Russia,2023-07-14,"Chervonopopivka, Siverskodonetsk raion","49.134983,38.075307",20th Combined Arms Army,"Mine plow/roller, Cope cage"
+18038,Tanks,T-72B Obr. 2022,Damaged,Russia,2023-07-14,"Chervonopopivka, Siverskodonetsk raion","49.134983,38.075307",20th Guards Combined Arms Army,"Mine plow/roller, Cope cage"
 18059,Tanks,T-80BVM,Destroyed,Russia,2023-07-14,,,,
 18062,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2023-07-14,"Polohy raion, Zaporizhzhia oblast",,,
 18075,Self-propelled artillery,152mm 2S5 'Giatsint-S',Destroyed,Russia,2023-07-14,"Vershyna, Bakhmut raion","48.5217090,38.1024072",,
@@ -10952,7 +10945,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 19252,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2023-08-22,"Kopani (Orikhiv hromada), Polohy raion","47.440639,35.755417",,
 19253,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2023-08-22,Zaporizhzhia oblast,,,
 19294,Tanks,T-72A,Abandoned,Russia,2023-08-22,"Chervonopopivka, Siverskodonetsk raion","49.135082,38.073360",488th Motor Rifle Regiment,"Cope cage, Damaged"
-19296,Tanks,T-72AV,Destroyed,Russia,2023-08-22,"Chervonopopivka, Siverskodonetsk raion","49.135036,38.075286",20th Combined Arms Army,"V, Mine plow/roller, Cope cage, Additional armour"
+19296,Tanks,T-72AV,Destroyed,Russia,2023-08-22,"Chervonopopivka, Siverskodonetsk raion","49.135036,38.075286",20th Guards Combined Arms Army,"V, Mine plow/roller, Cope cage, Additional armour"
 19299,Engineering,EOV-3521 (Ural-4320) excavator,Destroyed,Russia,2023-08-22,"Volnovakha raion, Donetsk oblast",,,
 19335,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-08-22,"Staromaiorske, Volnovakha raion",,,"V, ☐"
 19668,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2023-08-22,"Andriivka, Bakhmut raion","48.489571,37.973481",,"Turretless, V"
@@ -11297,7 +11290,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 23227,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2023-09-14,"Nevelske, Pokrovsk raion","48.060265,37.604463",,Turretless
 19960,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-09-15,"Klishchiivka, Bakhmut raion","48.529145,37.959603",,Turretless
 19995,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2023-09-15,"Bakhmut raion, Donetsk oblast",,,Z
-20078,Transport,KamAZ 8x8,Destroyed,Russia,2023-09-15,"Siverskodonetsk raion, Luhansk oblast",,,
 20105,Infantry fighting vehicles,BTR-D,Destroyed,Russia,2023-09-15,"Berkhivka, Bakhmut raion","48.632797,37.957576",217th Guards Airborne Regiment,
 20474,Self-propelled artillery,152mm 2S3(M) 'Akatsiya',Destroyed,Russia,2023-09-15,"Vasylivka raion, Zaporizhzhia oblast",,429th Motor Rifle Regiment,Turretless
 23624,Transport,UAZ-452,Destroyed,Russia,2023-09-15,"Verbove, Polohy raion","47.456882,35.902671",,"Z, Flipped"
@@ -11530,7 +11522,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 20384,Transport,Ural-43206,Destroyed,Russia,2023-10-05,"Gorodishche, Rylsk raion","51.647095,34.136834",,
 20385,Tanks,T-72B3,Destroyed,Russia,2023-10-05,Donetsk oblast,,,"Z, V, Mine plow/roller, Cope cage"
 20386,Tanks,Unknown tank,Destroyed,Russia,2023-10-05,"Semyhiria, Bakhmut raion","48.467444,38.142528",,
-20406,Transport,KamAZ 6x6,Destroyed,Russia,2023-10-05,Luhansk oblast,,20th Combined Arms Army,
+20406,Transport,KamAZ 6x6,Destroyed,Russia,2023-10-05,Luhansk oblast,,20th Guards Combined Arms Army,
 20896,Tanks,T-72AV,Destroyed,Russia,2023-10-05,"Svatove raion, Luhansk oblast",,752nd Motor Rifle Regiment,"Mine plow/roller, Cope cage, ⧸, Jammer"
 20292,Tanks,T-90M 'Proryv',Destroyed,Russia,2023-10-06,"Makiivka, Svatove raion","49.220949,38.019534",,Turretless
 20309,Tanks,T-80BV,Destroyed,Russia,2023-10-06,"Makiivka, Svatove raion","49.221072,38.019057",,Turretless
@@ -12765,7 +12757,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 22959,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-01-03,"Marinka, Pokrovsk raion","47.89375,37.518528",,
 22960,Infantry fighting vehicles,BMP-2(K),Damaged,Russia,2024-01-03,"Oleksandrivka, Donetsk raion","47.89288,37.52163",,"Z, PL-1, Mine plow/roller"
 24761,Self-propelled artillery,152mm 2S3(M) 'Akatsiya',Destroyed,Russia,2024-01-03,"Chornianka, Kakhovka raion","46.6171682,33.3645660",,Turretless
-35554,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2024-01-03,"Makiivka, Svatove raion","49.23649,38.02547",20th Combined Arms Army,"Turretless, Additional armour"
+35554,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2024-01-03,"Makiivka, Svatove raion","49.23649,38.02547",20th Guards Combined Arms Army,"Turretless, Additional armour"
 41988,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2024-01-03,"Svatove raion, Luhansk oblast",,,"Turretless, Shattered"
 22778,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-01-04,"Krynky, Kherson raion","46.72373,33.06115",,
 22793,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2024-01-04,"Stepove, Pokrovsk raion","48.192167,37.695861",,"Z, Cope cage"
@@ -13977,7 +13969,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 25110,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2024-03-21,"Terny, Kramatorsk raion","49.0819263,37.9969236",,
 25121,Infantry fighting vehicles,BMP-1AM 'Basurmanin',Destroyed,Russia,2024-03-21,Zaporizhzhia oblast,,,
 25353,Transport,KamAZ 6x6,Destroyed,Russia,2024-03-21,Donetsk oblast,,,
-25475,Tanks,T-72B Obr. 2022,Abandoned,Russia,2024-03-21,"Yampolivka, Kramatorsk raion","49.072601,38.009468",20th Combined Arms Army,"Z, O, V, Cope cage, Damaged"
+25475,Tanks,T-72B Obr. 2022,Abandoned,Russia,2024-03-21,"Yampolivka, Kramatorsk raion","49.072601,38.009468",20th Guards Combined Arms Army,"Z, O, V, Cope cage, Damaged"
 29350,Tanks,T-80BV,Destroyed,Russia,2024-03-21,"Berdychi, Pokrovsk raion","48.198866,37.649500",,Cope cage
 29563,Transport,GAZ-3308 'Sadko',Destroyed,Russia,2024-03-21,"Kreminna, Siverskodonetsk raion",,3rd Guards Combined Arms Army (ex-2nd Army Corps LNR),
 39484,Self-propelled artillery,122mm 2S1 'Gvozdika',Destroyed,Russia,2024-03-21,"Solodke, Volnovakha raion","47.768800,37.521700",,Turretless
@@ -14050,7 +14042,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 25465,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2024-03-26,Zaporizhzhia oblast,,,Cope cage
 25511,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-03-26,"Zelenopillia, Bakhmut raion","48.4637,37.97721",,Cope cage
 25531,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-03-26,"Terny, Kramatorsk raion","49.08403695,38.03136501",,
-25889,Tanks,T-72B Obr. 2022,Abandoned,Russia,2024-03-26,"Terny, Kramatorsk raion","49.09198,38.02922",20th Combined Arms Army,"Z, O, V, Cope cage, Damaged"
+25889,Tanks,T-72B Obr. 2022,Abandoned,Russia,2024-03-26,"Terny, Kramatorsk raion","49.09198,38.02922",20th Guards Combined Arms Army,"Z, O, V, Cope cage, Damaged"
 25913,Tanks,Unknown T-72 Obr. 2022,Damaged,Russia,2024-03-26,"Terny, Kramatorsk raion","49.0886707,38.0260438",,"Mine plow/roller, Cope cage"
 26020,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2024-03-26,"Terny, Kramatorsk raion","49.08894442,38.02505334",,
 26462,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2024-03-26,"Terny, Kramatorsk raion","49.08415691,38.02641567",,Cope cage
@@ -14171,7 +14163,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 26916,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2024-03-31,"Novomykhailivka, Pokrovsk raion",,,"Cope cage, Expanded cabin"
 27046,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2024-03-31,"Klynove, Bakhmut raion","48.551806,38.135194",,Shattered
 27237,Transport,Ural-4320,Destroyed,Russia,2024-03-31,"Volnovakha raion, Donetsk oblast",,Southern Military District,
-27438,Transport,Ural-4320,Destroyed,Russia,2024-03-31,"Bakhmut raion, Donetsk oblast",,,
+27438,Transport,Ural-4320,Destroyed,Russia,2024-03-31,"Opytne, Bakhmut raion","48.531451,38.007509",,
 27706,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2024-03-31,"Novomykhailivka, Pokrovsk raion","47.8670706501276,37.48858323402016",10th Guards Tank Regiment,"Turretless, Cope cage"
 30578,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2024-03-31,"Novomykhailivka, Pokrovsk raion","47.8617559568832,37.49156068082855",,Expanded cabin
 31284,Tanks,T-72B1K,Destroyed,Russia,2024-03-31,"Chervonopopivka, Siverskodonetsk raion","49.088861,38.066167",59th Guards Tank Regiment,"Turretless, Z, O, V, Cope cage"
@@ -14225,7 +14217,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 25535,Engineering,BREM-1(M) armoured recovery vehicle,Destroyed,Russia,2024-04-02,"Terny, Kramatorsk raion","49.0847585,38.0283610",,Cope cage
 25538,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2024-04-02,"Terny, Kramatorsk raion","49.083360,38.034566",,"Turretless, Shattered"
 25540,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-04-02,"Yampolivka, Kramatorsk raion","49.05523,38.04500",67th Motor Rifle Division,
-25543,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2024-04-02,"Yampolivka, Kramatorsk raion","49.06112,38.02281",,"Cope cage, Armour kit missing"
+25543,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2024-04-02,"Yampolivka, Kramatorsk raion","49.06112,38.02281",,"Turretless, Cope cage, Armour kit missing"
 25544,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2024-04-02,"Terny, Kramatorsk raion",,,Cope cage
 25545,Tanks,T-80*,Destroyed,Russia,2024-04-02,"Terny, Kramatorsk raion","49.08590573,38.04027161",,"Turretless, Shattered"
 25546,Infantry fighting vehicles,BMP-2M 675-sb3KDZ,Abandoned,Russia,2024-04-02,"Terny, Kramatorsk raion","49.055009,38.023239",31st Motor Rifle Regiment 'Bashkortostan',Jammer
@@ -14653,7 +14645,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 36497,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2024-04-26,"Berestove (Dvorichna hromada), Kupiansk raion","49.838537,37.928462",,
 37428,"Radars, jammers",1L261 counter-battery radar (for 1L260 'Zoopark-1M'),Destroyed,Russia,2024-04-26,"Malynivka, Volnovakha raion","47.502554,37.368204",,
 24644,Anti-aircraft systems,MT-LBVM(K) with ZU-23 AA gun,Destroyed,Russia,2024-04-27,"Andriivka, Bakhmut raion","48.49045,37.98229",,"Cope cage, Additional armour"
-26010,Tanks,Unknown T-72 Obr. 2022,Destroyed,Russia,2024-04-27,"Terny, Kramatorsk raion","49.10010,38.05204",,"Mine plow/roller, Cope cage"
+26010,Tanks,T-72B Obr. 2022,Destroyed,Russia,2024-04-27,"Terny, Kramatorsk raion","49.10010,38.05204",,"Mine plow/roller, Cope cage"
 26094,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-04-27,"Andriivka, Bakhmut raion","48.48756,37.99033",,
 26104,"Radars, jammers",Antenna vehicle (for 48Ya6-K1 'Podlet-K1' surveillance radar),Damaged,Russia,2024-04-27,"Krasnaya Polyana, Shebekino raion","50.554167,37.154167",,Loitering
 26107,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-04-27,"Kodema, Bakhmut raion","48.47311,38.05408",,
@@ -15429,7 +15421,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 27263,Tanks,T-80BV,Destroyed,Russia,2024-06-07,"Solodke, Volnovakha raion","47.805378,37.417668",,"Mine plow/roller, Turtle"
 27265,Tanks,T-72B3 Obr. 2022,Destroyed,Russia,2024-06-07,"Novooleksandrivka (Hrodivka hromada), Pokrovsk raion","48.2734,37.59808",,"Turretless, Cope cage"
 27266,Self-propelled artillery,240mm 2S4 'Tyulpan',Destroyed,Russia,2024-06-07,"Verkhnotoretske, Pokrovsk raion","48.222667,37.877444",385th Guards Artillery Brigade,"Shattered, Cope cage, Flipped"
-27267,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2024-06-07,"Kupiansk raion, Kharkiv oblast",,,Cope cage
+27267,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2024-06-07,"Kupiansk raion, Kharkiv oblast",,26th Guards Tank Regiment,Cope cage
 27269,Transport,KamAZ 6x6 fuel tanker,Destroyed,Russia,2024-06-07,Belgorod oblast,,,
 27273,Other,TDA-3 mobile smoke generator,Destroyed,Russia,2024-06-07,Kherson oblast,,,
 27274,Transport,KamAZ 6x6,Destroyed,Russia,2024-06-07,Kherson oblast,,,"V, ∆, ▲"
@@ -16359,16 +16351,15 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 30444,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-07-31,"Novooleksandrivka (Hrodivka hromada), Pokrovsk raion","48.25492,37.56117",,Cope cage
 30764,Drones,Supercam S350 reconnaissance UAV,Destroyed,Russia,2024-07-31,"Volnovakha raion, Donetsk oblast",,305th Artillery Brigade,
 34362,Self-propelled artillery,152mm 2S3(M) 'Akatsiya',Destroyed,Russia,2024-07-31,,,,"Turretless, Cope cage"
+22461,Tanks,T-72B3 Obr. 2022,Destroyed,Russia,2024-08-01,"Yahidne, Kupiansk raion","49.66115,37.91989",,"Z, Cope cage, Additional armour"
 23599,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2024-08-01,"Bakhmut, Bakhmut raion","48.561955,37.952009",102nd Motor Rifle Regiment,Turretless
 28642,Rocket and missile artillery,T-72 hull with RBU-6000 'Smerch-2' anti-submarine rocket launcher,Destroyed,Russia,2024-08-01,"Ploshchanka, Svatove raion","49.2309,38.065578",,"Cope cage, Improvised, Additional armour, Removed turret"
 28674,Self-propelled artillery,120mm 2S23 'Nona-SVK',Destroyed,Russia,2024-08-01,"Nezhuryne, Svatove raion","49.372073,38.019465",,
 28684,Infantry fighting vehicles,BTR-D,Destroyed,Russia,2024-08-01,"Bohdanivka, Bakhmut raion","48.61093,37.9209",217th Guards Airborne Regiment,"V, Cope cage"
 28689,Transport,Ural-4320,Destroyed,Russia,2024-08-01,"Kamianka (Ocheretyne hromada), Pokrovsk raion","48.173051,37.789031",,
-28700,Transport,Ural-4320,Destroyed,Russia,2024-08-01,Belgorod oblast,,,
 29005,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2024-08-01,"Vuhledar, Volnovakha raion","47.789030,37.347673",,"V, Cope cage, Expanded cabin"
 29119,Infantry fighting vehicles,BMD-4M,Destroyed,Russia,2024-08-01,"Bakhmut raion, Donetsk oblast",,137th Guards Airborne Regiment,"Turretless, Shattered, Cope cage, Additional armour"
 29859,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2024-08-01,Donetsk oblast,,,"Cope cage, Jammer"
-30113,Tanks,T-72B3 Obr. 2016,Destroyed,Russia,2024-08-01,,,,Cope cage
 34685,Anti-aircraft systems,MT-LB(V) with S-60 AA gun,Destroyed,Russia,2024-08-01,,,,"O, Cope cage, ∇"
 27138,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2024-08-02,"Urozhaine, Volnovakha raion","47.740778,36.822778",,Cope cage
 28673,Self-propelled artillery,120mm 2S9 'Nona-S',Destroyed,Russia,2024-08-02,"Soledar, Bakhmut raion","48.689097,38.082880",106th Guards Airborne Division,"Turretless, Shattered"
@@ -16442,7 +16433,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 33658,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-08-06,"Ocheretyne, Pokrovsk raion","48.244083,37.617861",,"O, Cope cage, ☐"
 35627,Towed artillery,122mm 2A18 D-30 howitzer,Destroyed,Russia,2024-08-06,"Soloviove, Pokrovsk raion","48.223306,37.597556",,
 43076,Tanks,T-64BV,Destroyed,Russia,2024-08-06,"Berestove, Bakhmut raion",,,"Turretless, Cope cage"
-28778,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-08-07,"Chasiv Yar, Bakhmut raion",,,Cope cage
 28817,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2024-08-07,"Sokil, Pokrovsk raion","48.23316,37.56039",,Flipped
 28848,Transport,Ural-4320,Destroyed,Russia,2024-08-07,"Sudzha raion, Kursk oblast",,,"Z, ◇"
 28855,Transport,Ural-4320,Destroyed,Russia,2024-08-07,"Pushkarnoe, Sudzha raion","51.216772,35.402327",,
@@ -17368,7 +17358,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 30242,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2024-09-26,"Ivanivka (Hrodivka hromada), Pokrovsk raion","48.26224,37.42163",,Cope cage
 30262,Drones,ZALA Z-16 (421-16Е) reconnaissance UAV,Destroyed,Russia,2024-09-26,,,,
 30263,Drones,ZALA Z-16 (421-16Е) reconnaissance UAV,Destroyed,Russia,2024-09-26,"Zelene Pole, Kramatorsk raion","48.334543,37.591825",,Loitering
-30289,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-09-26,"Pishchane (Petropavlivka hromada), Kupiansk raion","49.57412,37.844274",,"Turretless, Shattered, Cope cage, Jammer"
+30289,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-09-26,"Pishchane (Petropavlivka hromada), Kupiansk raion","49.57412,37.844274",,"Turretless, Shattered, Cope cage, Jammer, Additional armour"
 30296,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2024-09-26,"Novohrodivka, Pokrovsk raion","48.205272,37.347538",15th Separate Guards Peacekeeping Motor Rifle Brigade,"Turretless, O, Cope cage, ☐, Additional armour"
 30362,Infantry fighting vehicles,MT-LBVM(K),Destroyed,Russia,2024-09-26,"Pishchane (Petropavlivka hromada), Kupiansk raion","49.574570,37.845691",,"Cope cage, Jammer, Additional armour"
 30397,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-09-26,"Zhuravlevka, Belgorod raion","50.3287956,36.3261041",,"Turretless, Cope cage, ◇, Jammer, ✕, Additional armour"
@@ -18788,10 +18778,10 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 34036,Transport,UAZ-39094 'Fermer',Destroyed,Russia,2024-12-10,"Korenevo raion, Kursk oblast",,VDV (Russian Airborne Forces),"Cope cage, Jammer"
 34118,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2024-12-10,"Bakhmut raion, Donetsk oblast",,,Turtle
 34252,Infantry mobility vehicles,RIDA 'Buran' ASV,Destroyed,Russia,2024-12-10,"Darino, Sudzha raion","51.260895,35.009058",76th Guards Air Assault Division,
-34256,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-12-10,"Cherkasskoe Porechnoe, Sudzha raion",,11th Separate Guards Air Assault Brigade,"Turretless, ◇, ✕, Additional armour"
 34257,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2024-12-10,"Cherkasskoe Porechnoe, Sudzha raion","51.309778,35.361778",11th Separate Guards Air Assault Brigade,Cope cage
 34258,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2024-12-10,"Cherkasskoe Porechnoe, Sudzha raion",,11th Separate Guards Air Assault Brigade,"Turretless, Cope cage"
 34283,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2024-12-10,Kursk oblast,,55th Guards Naval Infantry Division (ex-155th Brigade),"Cope cage, Jammer"
+34365,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2024-12-10,"Cherkasskoe Porechnoe, Sudzha raion","51.30909,35.35823",11th Separate Guards Air Assault Brigade,"Turretless, Cope cage, ◇, Jammer, ✕, Additional armour"
 36386,Drones,'Feniks' reconnaissance UAV,Captured,Russia,2024-12-10,,,,
 32475,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2024-12-11,"Starytsia, Chuhuiv raion","50.265778,36.757194",,Cope cage
 32476,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2024-12-11,"Starytsia, Chuhuiv raion","50.2655,36.758139",,
@@ -18946,8 +18936,8 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 44446,Tanks,Unknown tank,Abandoned,Russia,2024-12-24,"Pishchane (Petropavlivka hromada), Kupiansk raion","49.573574,37.771126",,"Cope cage, Damaged, Jammer"
 44447,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2024-12-24,"Pishchane (Petropavlivka hromada), Kupiansk raion","49.573533,37.771192",,
 32851,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2024-12-25,,,,"Cope cage, ☐"
-35791,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2024-12-25,,,,"Turretless, Cope cage, Additional armour, Removed turret"
 36898,Infantry fighting vehicles,BMP-3,Destroyed,Russia,2024-12-25,"Novozlatopil (Malynivka hromada), Polohy raion","47.658190,36.566540",,"Turretless, Shattered, Flipped"
+38597,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2024-12-25,,,,"Turretless, Cope cage, Additional armour, Removed turret"
 32837,Tanks,T-62*,Destroyed,Russia,2024-12-26,"Bakhmut, Bakhmut raion","48.54416,37.94021",,"V, Cope cage, Additional armour"
 32838,Infantry fighting vehicles,BMP-1 675-sb3KDZ,Destroyed,Russia,2024-12-26,"Klishchiivka, Bakhmut raion","48.510000,37.937344",,"Cope cage, Jammer"
 32839,Infantry fighting vehicles,BMP-1 675-sb3KDZ,Destroyed,Russia,2024-12-26,"Klishchiivka, Bakhmut raion","48.510062,37.941150",,Cope cage
@@ -19346,8 +19336,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 33702,Tanks,Unknown T-72 Obr. 2022,Destroyed,Russia,2025-01-28,Kharkiv oblast,,,Cope cage
 33705,Engineering,BAT-2(M) heavy engineering vehicle,Destroyed,Russia,2025-01-28,Kharkiv oblast,,,Cope cage
 33706,Tanks,T-80BVM,Destroyed,Russia,2025-01-28,Zaporizhzhia oblast,,,Cope cage
-34032,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2025-01-28,"Pishchane (Petropavlivka hromada), Kupiansk raion",,,"Turretless, Additional armour"
-34033,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2025-01-28,"Pishchane (Petropavlivka hromada), Kupiansk raion",,,Turretless
 34530,Rocket and missile artillery,220mm BM-1 (for TOS-1A 'Solntsepek'),Destroyed,Russia,2025-01-28,"Selydove, Pokrovsk raion","48.151806,37.333549",,Shattered
 44760,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2025-01-28,Donetsk oblast,,,
 33716,Infantry fighting vehicles,BMD-2,Abandoned,Russia,2025-01-29,"Chasiv Yar, Bakhmut raion","48.589028,37.843",98th Guards Airborne Division,"Cope cage, Damaged, Additional armour"
@@ -19674,7 +19662,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 34324,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2025-02-21,Kursk oblast,,810th Separate Guards Naval Infantry Brigade,"Jammer, Turtle"
 34347,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2025-02-21,Kursk oblast,,810th Separate Guards Naval Infantry Brigade,
 34348,Infantry mobility vehicles,Remdiesel Z-STS 'Akhmat',Destroyed,Russia,2025-02-21,Kursk oblast,,810th Separate Guards Naval Infantry Brigade,
-34365,Infantry fighting vehicles,BMP-2(K),Destroyed,Russia,2025-02-21,"Cherkasskoe Porechnoe, Sudzha raion","51.30909,35.35823",,"Cope cage, Jammer"
 34657,Tanks,T-80BV,Destroyed,Russia,2025-02-21,"Mykolaivka (Novohrodivka hromada), Pokrovsk raion",,,Cope cage
 35013,Transport,UAZ-452,Destroyed,Russia,2025-02-21,"Yasnohorivka (Krasnohorivka), Pokrovsk raion","48.208222,37.727361",Central Military District,
 35233,Tanks,T-90M 'Proryv',Damaged,Russia,2025-02-21,"Plekhovo, Sudzha raion","51.111815,35.371577",,Cope cage
@@ -19712,7 +19699,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 34442,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2025-02-24,,,,"Cope cage, Additional armour"
 34466,Anti-aircraft systems,9A83M2 TELAR (for 9K81M2 S-300V4),Destroyed,Russia,2025-02-24,Zaporizhzhia oblast,,,
 34734,Infantry mobility vehicles,AMN-590951 'VPK-Ural',Destroyed,Russia,2025-02-24,"Pokrovsk raion, Donetsk oblast",,,
-34809,Tanks,Unknown tank,Destroyed,Russia,2025-02-24,Kursk oblast,,,Cope cage
+34809,Tanks,T-62MV Obr. 2022,Destroyed,Russia,2025-02-24,Kursk oblast,,,Cope cage
 36700,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2025-02-24,"Novooleksiivka, Pokrovsk raion","48.128194,37.226639",,Cope cage
 34431,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2025-02-25,"Pokrovsk raion, Donetsk oblast",,,"Cope cage, Jammer, Additional armour"
 34433,Transport,Ural-4320,Destroyed,Russia,2025-02-25,,,144th Guards Motor Rifle Division,Cope cage
@@ -20310,7 +20297,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 36288,Tanks,Unknown tank,Destroyed,Russia,2025-04-06,"Sribne, Pokrovsk raion","48.09311,37.02447",,"Jammer, Turtle"
 36298,Other,Unknown vehicle,Destroyed,Russia,2025-04-06,"Burlatske, Volnovakha raion","47.89935,36.76715",,
 36358,Tanks,T-80BVM Obr. 2022,Destroyed,Russia,2025-04-06,"Sribne, Pokrovsk raion","48.0896078,37.0085849",,"Cope cage, Jammer"
-39581,Tanks,Unknown tank,Destroyed,Russia,2025-04-06,"Sribne, Pokrovsk raion","48.091631,37.015364",,"Mine plow/roller, Turtle"
+39581,Tanks,Unknown T-72 Obr. 2022,Destroyed,Russia,2025-04-06,"Sribne, Pokrovsk raion","48.091631,37.015364",,"Mine plow/roller, Turtle"
 35692,Infantry fighting vehicles,BMP-1 675-sb3KDZ,Destroyed,Russia,2025-04-07,"Vozdvyzhenka, Pokrovsk raion","48.29629,37.49305",,Cope cage
 35697,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2025-04-07,"Guevo, Sudzha raion","51.10993,35.20522",,
 35698,Infantry mobility vehicles,KamAZ-53949 'Typhoon-K',Destroyed,Russia,2025-04-07,"Guevo, Sudzha raion","51.113274,35.19503",,"Cope cage, Jammer, Additional armour"
@@ -20659,7 +20646,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 36591,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2025-05-01,"Nesterianka, Polohy raion","47.488470,35.714390",,Cope cage
 36594,Transport,Ural-43206,Destroyed,Russia,2025-05-01,"Bakhmut raion, Donetsk oblast",,,"Z, ☐"
 36595,Transport,Ural-43206,Destroyed,Russia,2025-05-01,"Bakhmut raion, Donetsk oblast",,,
-36608,Transport,ATS-59G artillery tractor,Destroyed,Russia,2025-05-01,"Makiivka, Svatove raion","49.233861,37.984167",20th Combined Arms Army,"Cope cage, Jammer, Additional armour"
+36608,Transport,ATS-59G artillery tractor,Destroyed,Russia,2025-05-01,"Makiivka, Svatove raion","49.233861,37.984167",20th Guards Combined Arms Army,"Cope cage, Jammer, Additional armour"
 36613,Tanks,Unknown T-80 Obr. 2022,Destroyed,Russia,2025-05-01,Kursk oblast,,,"Turretless, Shattered"
 36618,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2025-05-01,"Ocheretyne, Pokrovsk raion",,,Cope cage
 36635,Engineering,EOV-4421 (KrAZ-255) excavator,Destroyed,Russia,2025-05-01,,,,Cope cage
@@ -20860,7 +20847,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 39626,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2025-05-20,"Bakhmut raion, Donetsk oblast",,6th Separate Guards Motor Rifle Brigade (ex-6th Regiment LNR),"Cope cage, Additional armour"
 37105,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2025-05-21,"Burlatske, Volnovakha raion","47.872167,36.752556",,Cope cage
 37107,Transport,KamAZ 4x4,Destroyed,Russia,2025-05-21,"Startsevo, Valuyki raion","50.23029,37.87625",,Cope cage
-37110,Tanks,T-80*,Destroyed,Russia,2025-05-21,"Novoandriivka, Pokrovsk raion","48.115,37.033444",,Cope cage
+37110,Tanks,T-80BVM Obr. 2022,Destroyed,Russia,2025-05-21,"Novoandriivka, Pokrovsk raion","48.115,37.033444",,Cope cage
 37123,Tanks,Unknown T-80 Obr. 2022,Destroyed,Russia,2025-05-21,"Novooleksiivka, Pokrovsk raion","48.12653,37.21132",,"Turretless, Mine plow/roller, Cope cage"
 37138,Transport,Ural-4320,Destroyed,Russia,2025-05-21,Kursk oblast,,,
 37167,Infantry fighting vehicles,BRM-1(K) reconnaissance vehicle,Destroyed,Russia,2025-05-21,"Novoolenivka, Kramatorsk raion","48.39936,37.52681",,Turretless
@@ -21038,7 +21025,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 37570,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2025-06-12,"Soledar, Bakhmut raion","48.718197,38.021267",,Turtle
 37996,Transport,KamAZ 6x6,Destroyed,Russia,2025-06-12,,,,
 39785,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2025-06-12,Donetsk oblast,,,Cope cage
-22461,Tanks,T-72B3 Obr. 2022,Destroyed,Russia,2025-06-13,"Yahidne, Kupiansk raion","49.66115,37.91989",,"Z, Cope cage, Additional armour"
 37573,Airplanes,Su-25 close air support aircraft,Destroyed,Russia,2025-06-13,"Soledar, Bakhmut raion","48.714722,38.072889",,Shattered
 37582,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2025-06-13,"Burlatske, Volnovakha raion",,,"Cope cage, Jammer"
 37585,Infantry fighting vehicles,BTR-70,Destroyed,Russia,2025-06-13,"Sadovoye Tovarishchestvo Glushkovo, Glushkovo raion","51.293827,34.730317",,"Z, V, Additional armour"
@@ -21454,7 +21440,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 39782,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2025-08-12,"Udachne, Pokrovsk raion","48.228350,37.026350",,"Turretless, Cope cage"
 38579,Towed artillery,100mm 2A29 MT-12 'Rapira' anti-tank gun,Destroyed,Russia,2025-08-13,,,,
 38580,Transport,Ural-4320,Destroyed,Russia,2025-08-13,,,Southern Military District,"Z, Cope cage, ☐"
-38597,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2025-08-13,,,,Cope cage
 39404,Infantry mobility vehicles,Remdiesel Z-STS 'Akhmat',Destroyed,Russia,2025-08-13,"Niu-York, Bakhmut raion",,,Cope cage
 40202,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2025-08-13,"Stara Mykolaivka, Kramatorsk raion","48.326016,37.694943",,"Cope cage, Jammer"
 40725,Tanks,Unknown tank,Destroyed,Russia,2025-08-13,"Rozdolne, Volnovakha raion","47.94176,36.94869",,Turtle
@@ -23026,7 +23011,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 44437,Helicopters,Mi-8MTV-5M transport helicopter,Damaged,Russia,2026-04-29,"Babki, Rossosh raion","50.237431,39.748959",,Loitering
 44438,Helicopters,Mi-28 attack helicopter,Damaged,Russia,2026-04-29,"Babki, Rossosh raion","50.237219,39.748170",,Loitering
 44445,Tanks,T-80BVM Obr. 2022,Destroyed,Russia,2026-04-30,"Pokrovsk, Pokrovsk raion","48.26982,37.16905",,Cope cage
-44462,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-04-30,"Kramatorsk raion, Donetsk oblast",,,"Turretless, Armour kit missing, Turtle, Mine plow/roller"
+44462,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-04-30,"Kramatorsk raion, Donetsk oblast",,,"Turretless, Mine plow/roller, Armour kit missing, Turtle"
 44541,Transport,Ural-4320,Destroyed,Russia,2026-04-30,"Tavrovo, Belgorod raion","50.490681,36.575205",,"◇, Jammer, ✕"
 44593,Transport,KamAZ 6x6,Destroyed,Russia,2026-04-30,"Polkove, Mariupol raion","47.459164,37.524992",,"Cope cage, Additional armour, Loitering"
 44596,Transport,9T452 transloader (for 9K57 'Uragan'),Destroyed,Russia,2026-04-30,Luhansk oblast,,,Shattered
@@ -23570,6 +23555,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 46320,Transport,ZiL-131,Destroyed,Russia,2026-08-04,"Khromivka, Bakhmut raion","48.726864,37.945267",,
 46348,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-08-04,"Lyman Pershyi, Kupiansk raion",,,"Cope cage, Additional armour"
 46362,Other,'Impuls-M' universal tracked platform,Destroyed,Russia,2026-08-06,"Vovchansk, Chuhuiv raion","50.300417,36.911732",,Cope cage
+48315,Engineering,MTU-20 bridge layer,Destroyed,Russia,2026-08-06,,,,Additional armour
 46371,Transport,UAZ Patriot jeep,Destroyed,Russia,2026-08-07,"Kherson raion, Kherson oblast",,Rosgvardiya,
 46372,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-08-07,Kursk oblast,,,"Shattered, Cope cage"
 46533,Towed artillery,122mm 2A18 D-30 howitzer,Destroyed,Russia,2026-08-07,Zaporizhzhia oblast,,,Cope cage
@@ -23585,7 +23571,6 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 46389,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-08-09,"Vovchanske, Melitopol raion","46.608077,35.113022",,Loitering
 46443,Drones,ZALA Z-16 (421-16Е) reconnaissance UAV,Captured,Russia,2026-08-10,,,,
 46441,Self-propelled artillery,203mm 2S7(M) 'Pion'/'Malka',Destroyed,Russia,2026-08-11,"Novoocheretuvate, Volnovakha raion","47.908114,36.825166",,
-46488,Vessels,Project 22160 'Vasily Bykov' class patrol ship,Damaged,Russia,2026-08-11,"Novorossiysk, Novorossiysk okrug","44.711725,37.832689",Black Sea Fleet,Loitering
 46495,Vessels,Project 21631 'Buyan-M' class corvette,Damaged,Russia,2026-08-11,"Novorossiysk, Novorossiysk okrug","44.714939,37.834765",Black Sea Fleet,Loitering
 46764,Tanks,T-80BV Obr. 2022,Destroyed,Russia,2026-08-11,Donetsk oblast,,40th Separate Naval Infantry Brigade,Turretless
 46494,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-08-12,"Tavilzhanka, Kupiansk raion","49.830822,37.817094",,"Cope cage, Additional armour"
@@ -23811,7 +23796,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48120,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-10-05,"Vremivka, Volnovakha raion","47.837165,36.772501",,"Cope cage, Jammer"
 48121,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-10-05,"Vremivka, Volnovakha raion","47.834448,36.804902",Eastern Military District,
 47455,Infantry mobility vehicles,AMN-590951 'VPK-Ural',Destroyed,Russia,2026-10-06,"Kulbaki, Glushkovo raion","51.247253,34.811713",83rd Separate Guards Air Assault Brigade,"Jammer, Additional armour"
-47460,Transport,Ural-4320,Destroyed,Russia,2026-10-06,"Stepove, Shchastia raion","48.773556,39.600556",,Loitering
+47460,Transport,Ural-4320,Destroyed,Russia,2026-10-06,"Stepove, Shchastia raion","48.773556,39.600556",,"Loitering, Flipped"
 47462,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-10-07,"Shyrokyi, Shchastia raion","48.810556,39.623411",,Loitering
 47465,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-10-07,"Chonhar, Henichesk raion","46.001511,34.547594",,Loitering
 47466,Transport,KamAZ 6x6,Destroyed,Russia,2026-10-07,,,,
@@ -23849,7 +23834,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 47605,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-10-19,Kursk oblast,,,Cope cage
 47613,Towed artillery,152mm 2A36 'Giatsint-B' field gun,Destroyed,Russia,2026-10-19,,,,
 47655,Self-propelled artillery,152mm 2S19M2 'Msta-S',Destroyed,Russia,2026-10-19,"Shebekino raion, Belgorod oblast",,,"Cope cage, Additional armour"
-47897,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-10-19,"Novoielyzavetivka, Pokrovsk raion","48.129688,37.033729",,"Shattered, Cope cage"
+47897,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-10-19,"Novoielyzavetivka, Pokrovsk raion","48.129688,37.033729",,"Cope cage, Shattered"
 47592,Anti-aircraft systems,9A317M TELAR (for 9K317M 'Buk-M3'),Damaged,Russia,2026-10-20,South Ukraine,,,"Loitering, Additional armour"
 47606,Transport,KamAZ 6x6 fuel tanker,Destroyed,Russia,2026-10-20,South Ukraine,,,Loitering
 47609,Towed artillery,122mm 2A18 D-30 howitzer,Destroyed,Russia,2026-10-20,"Siverskodonetsk raion, Luhansk oblast",,,
@@ -23943,7 +23928,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48256,Anti-aircraft systems,72V6 combat vehicle (for 96K6 'Pantsir-S1'),Destroyed,Russia,2026-11-21,Donetsk oblast,,,Cope cage
 48260,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-11-21,"Svatove raion, Luhansk oblast",,,Jammer
 48282,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-21,"Kamianka, Kupiansk raion","49.98322,37.76877",,"Cope cage, Turtle, Additional armour, Hedgehog"
-48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Loitering, Underwater"
+48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Underwater, Loitering"
 48317,Transport,KrAZ-255B,Destroyed,Russia,2026-11-22,"Novoekonomichne, Pokrovsk raion","48.343980,37.313566",,"Shattered, Flipped"
 48259,Transport,Ural-4320,Destroyed,Russia,2026-11-23,"Svatove raion, Luhansk oblast",,,Cope cage
 48291,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2026-11-23,"Chuhuiv raion, Kharkiv oblast",,,"Cope cage, Jammer, Hedgehog"

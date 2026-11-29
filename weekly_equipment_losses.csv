@@ -10,7 +10,7 @@ week,type,losses
 2022-02-21,"Radars, jammers",1
 2022-02-21,Rocket and missile artillery,5
 2022-02-21,Self-propelled artillery,2
-2022-02-21,Tanks,41
+2022-02-21,Tanks,42
 2022-02-21,Towed artillery,3
 2022-02-21,Transport,89
 2022-02-28,Airplanes,7
@@ -43,7 +43,7 @@ week,type,losses
 2022-03-07,Rocket and missile artillery,3
 2022-03-07,Self-propelled artillery,10
 2022-03-07,Tanks,49
-2022-03-07,Towed artillery,1
+2022-03-07,Towed artillery,2
 2022-03-07,Transport,73
 2022-03-14,Airplanes,3
 2022-03-14,"Ambulances, medical vehicles",4
@@ -154,7 +154,7 @@ week,type,losses
 2022-04-25,Self-propelled artillery,8
 2022-04-25,Tanks,30
 2022-04-25,Towed artillery,2
-2022-04-25,Transport,63
+2022-04-25,Transport,62
 2022-05-02,"Ambulances, medical vehicles",1
 2022-05-02,Anti-aircraft systems,4
 2022-05-02,Anti-tank systems,1
@@ -259,7 +259,7 @@ week,type,losses
 2022-06-27,Drones,3
 2022-06-27,Engineering,3
 2022-06-27,Helicopters,2
-2022-06-27,Infantry fighting vehicles,39
+2022-06-27,Infantry fighting vehicles,38
 2022-06-27,Infantry mobility vehicles,2
 2022-06-27,Other,2
 2022-06-27,"Radars, jammers",2
@@ -267,7 +267,7 @@ week,type,losses
 2022-06-27,Self-propelled artillery,6
 2022-06-27,Tanks,22
 2022-06-27,Towed artillery,1
-2022-06-27,Transport,33
+2022-06-27,Transport,34
 2022-07-04,"Ambulances, medical vehicles",1
 2022-07-04,Anti-aircraft systems,4
 2022-07-04,Drones,3
@@ -374,7 +374,7 @@ week,type,losses
 2022-09-05,"Command posts, communication",18
 2022-09-05,Drones,1
 2022-09-05,Engineering,13
-2022-09-05,Infantry fighting vehicles,133
+2022-09-05,Infantry fighting vehicles,132
 2022-09-05,Infantry mobility vehicles,7
 2022-09-05,Other,1
 2022-09-05,"Radars, jammers",2
@@ -496,7 +496,7 @@ week,type,losses
 2022-11-07,"Command posts, communication",4
 2022-11-07,Drones,7
 2022-11-07,Engineering,3
-2022-11-07,Infantry fighting vehicles,68
+2022-11-07,Infantry fighting vehicles,67
 2022-11-07,Infantry mobility vehicles,4
 2022-11-07,"Radars, jammers",4
 2022-11-07,Rocket and missile artillery,3
@@ -638,7 +638,7 @@ week,type,losses
 2023-01-30,Self-propelled artillery,8
 2023-01-30,Tanks,13
 2023-01-30,Towed artillery,3
-2023-01-30,Transport,9
+2023-01-30,Transport,8
 2023-02-06,Airplanes,1
 2023-02-06,"Ambulances, medical vehicles",1
 2023-02-06,Anti-aircraft systems,3
@@ -655,7 +655,7 @@ week,type,losses
 2023-02-13,Anti-aircraft systems,3
 2023-02-13,Anti-tank systems,1
 2023-02-13,Engineering,1
-2023-02-13,Infantry fighting vehicles,25
+2023-02-13,Infantry fighting vehicles,23
 2023-02-13,Infantry mobility vehicles,4
 2023-02-13,"Radars, jammers",1
 2023-02-13,Rocket and missile artillery,5
@@ -674,7 +674,7 @@ week,type,losses
 2023-02-20,Self-propelled artillery,3
 2023-02-20,Tanks,17
 2023-02-20,Towed artillery,5
-2023-02-20,Transport,4
+2023-02-20,Transport,3
 2023-02-27,Airplanes,2
 2023-02-27,"Ambulances, medical vehicles",1
 2023-02-27,Anti-aircraft systems,2
@@ -769,7 +769,7 @@ week,type,losses
 2023-04-24,Drones,6
 2023-04-24,Engineering,2
 2023-04-24,Helicopters,1
-2023-04-24,Infantry fighting vehicles,29
+2023-04-24,Infantry fighting vehicles,28
 2023-04-24,"Radars, jammers",2
 2023-04-24,Rocket and missile artillery,2
 2023-04-24,Self-propelled artillery,1
@@ -825,7 +825,7 @@ week,type,losses
 2023-05-29,Anti-aircraft systems,5
 2023-05-29,Drones,1
 2023-05-29,Engineering,1
-2023-05-29,Infantry fighting vehicles,35
+2023-05-29,Infantry fighting vehicles,34
 2023-05-29,Infantry mobility vehicles,1
 2023-05-29,Other,2
 2023-05-29,"Radars, jammers",2
@@ -1012,7 +1012,7 @@ week,type,losses
 2023-09-11,Self-propelled artillery,8
 2023-09-11,Tanks,7
 2023-09-11,Towed artillery,3
-2023-09-11,Transport,9
+2023-09-11,Transport,8
 2023-09-11,Vessels,2
 2023-09-18,Airplanes,1
 2023-09-18,Anti-aircraft systems,2
@@ -1533,10 +1533,10 @@ week,type,losses
 2024-07-29,Self-propelled artillery,7
 2024-07-29,Tanks,13
 2024-07-29,Towed artillery,2
-2024-07-29,Transport,16
+2024-07-29,Transport,15
 2024-08-05,Drones,9
 2024-08-05,Helicopters,2
-2024-08-05,Infantry fighting vehicles,42
+2024-08-05,Infantry fighting vehicles,41
 2024-08-05,Infantry mobility vehicles,3
 2024-08-05,Rocket and missile artillery,2
 2024-08-05,Self-propelled artillery,9
@@ -1793,7 +1793,7 @@ week,type,losses
 2025-01-27,Anti-tank systems,1
 2025-01-27,Drones,9
 2025-01-27,Engineering,1
-2025-01-27,Infantry fighting vehicles,32
+2025-01-27,Infantry fighting vehicles,30
 2025-01-27,Infantry mobility vehicles,3
 2025-01-27,Rocket and missile artillery,3
 2025-01-27,Self-propelled artillery,2
@@ -1822,7 +1822,7 @@ week,type,losses
 2025-02-17,Anti-aircraft systems,1
 2025-02-17,Drones,4
 2025-02-17,Engineering,1
-2025-02-17,Infantry fighting vehicles,54
+2025-02-17,Infantry fighting vehicles,53
 2025-02-17,Infantry mobility vehicles,2
 2025-02-17,Rocket and missile artillery,2
 2025-02-17,Self-propelled artillery,2
@@ -2001,7 +2001,7 @@ week,type,losses
 2025-06-09,Infantry mobility vehicles,1
 2025-06-09,Rocket and missile artillery,2
 2025-06-09,Self-propelled artillery,3
-2025-06-09,Tanks,11
+2025-06-09,Tanks,10
 2025-06-09,Towed artillery,1
 2025-06-09,Transport,12
 2025-06-16,Drones,3
@@ -2085,7 +2085,7 @@ week,type,losses
 2025-08-11,"Command posts, communication",1
 2025-08-11,Drones,2
 2025-08-11,Engineering,1
-2025-08-11,Infantry fighting vehicles,19
+2025-08-11,Infantry fighting vehicles,18
 2025-08-11,Infantry mobility vehicles,2
 2025-08-11,Rocket and missile artillery,1
 2025-08-11,Self-propelled artillery,1
@@ -2530,6 +2530,7 @@ week,type,losses
 2026-07-27,Transport,16
 2026-08-03,Anti-aircraft systems,1
 2026-08-03,Drones,1
+2026-08-03,Engineering,1
 2026-08-03,Infantry mobility vehicles,1
 2026-08-03,Other,2
 2026-08-03,Rocket and missile artillery,2
@@ -2544,7 +2545,7 @@ week,type,losses
 2026-08-10,Tanks,3
 2026-08-10,Towed artillery,1
 2026-08-10,Transport,11
-2026-08-10,Vessels,2
+2026-08-10,Vessels,1
 2026-08-17,Anti-aircraft systems,1
 2026-08-17,Drones,6
 2026-08-17,Engineering,1
