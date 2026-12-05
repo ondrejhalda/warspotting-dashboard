@@ -23947,6 +23947,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48327,Infantry mobility vehicles,STS 'Sarmat-3',Destroyed,Russia,2026-11-28,"Vasylivka raion, Zaporizhzhia oblast",,VDV (Russian Airborne Forces),
 48328,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-30,"Svatove raion, Luhansk oblast",,,"Cope cage, Jammer"
 48329,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-30,"Kramatorsk raion, Donetsk oblast",,,Cope cage
-48342,Infantry mobility vehicles,KamAZ-53949 'Feniks',Destroyed,Russia,2026-11-30,Kharkiv oblast,,,
+48342,Infantry mobility vehicles,KamAZ-53949 'Feniks',Destroyed,Russia,2026-11-30,"Babka, Valuyki raion","50.143873,37.821321",,
 48341,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-01,"Dachne (Novopavlivka hromada), Synelnykove raion","48.083015,36.812665",,"Cope cage, Additional armour"
 48357,Transport,ATS-59G artillery tractor,Destroyed,Russia,2026-12-03,"Polohy raion, Zaporizhzhia oblast",,,"Cope cage, Hedgehog"
+48360,"Radars, jammers",R-378A 'Tobol' jamming station (for R-330 'Mandat'),Destroyed,Russia,2026-12-03,Crimea,,,KUNG
