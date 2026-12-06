@@ -23913,6 +23913,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48171,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-11-13,"Dobropillia, Pokrovsk raion",,,Cope cage
 48170,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-15,"Siverskodonetsk raion, Luhansk oblast",,,
 48254,Transport,KamAZ 6x6,Destroyed,Russia,2026-11-15,South Ukraine,,,"Cope cage, Loitering"
+48361,Tanks,T-80BV,Destroyed,Russia,2026-11-15,,,,"Turretless, Shattered, V"
 48168,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-16,"Novopetrovka, Valuyki raion","50.138490,37.742845",,"Cope cage, ◇, ✕, Additional armour, Hedgehog"
 48169,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,2026-11-16,"Novopetrovka, Valuyki raion","50.138490,37.742845",,Additional armour
 48191,Tanks,T-72B3 Obr. 2022,Destroyed,Russia,2026-11-16,,,,Cope cage
