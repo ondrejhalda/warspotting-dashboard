@@ -23934,11 +23934,11 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48247,Infantry fighting vehicles,BMP-2(K),Abandoned,Russia,2026-11-19,"Polohy raion, Zaporizhzhia oblast",,,"Cope cage, Damaged, Jammer, Additional armour"
 48248,Transport,KamAZ 6x6,Destroyed,Russia,2026-11-19,Luhansk oblast,,,"Cope cage, Additional armour"
 48294,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2026-11-20,"Kamianka, Kupiansk raion",,,"Cope cage, Hedgehog"
-48255,Transport,'Federal-42591',Destroyed,Russia,2026-11-21,South Ukraine,,Rosgvardiya,"Cope cage, Loitering, Jammer, Additional armour"
+48255,Transport,'Federal-42591',Destroyed,Russia,2026-11-21,"Krasnyi Derkul, Shchastia raion","48.872469,39.813808",Rosgvardiya,"Cope cage, Loitering, Jammer, Additional armour"
 48256,Anti-aircraft systems,72V6 combat vehicle (for 96K6 'Pantsir-S1'),Destroyed,Russia,2026-11-21,Donetsk oblast,,,Cope cage
 48260,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-11-21,"Svatove raion, Luhansk oblast",,,Jammer
 48282,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-21,"Kamianka, Kupiansk raion","49.98322,37.76877",,"Cope cage, Turtle, Additional armour, Hedgehog"
-48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Underwater, Loitering"
+48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Loitering, Underwater"
 48317,Transport,KrAZ-255B,Destroyed,Russia,2026-11-22,"Novoekonomichne, Pokrovsk raion","48.343980,37.313566",,"Shattered, Flipped"
 48291,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2026-11-23,"Chuhuiv raion, Kharkiv oblast",,,"Cope cage, Jammer, Hedgehog"
 48295,Tanks,T-72B(1),Destroyed,Russia,2026-11-23,Donetsk oblast,,,Cope cage
