@@ -23896,6 +23896,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48099,Tanks,T-62*,Destroyed,Russia,2026-11-04,"Pokrovsk raion, Donetsk oblast",,,Cope cage
 48113,Transport,GAZ-66,Destroyed,Russia,2026-11-04,Donetsk oblast,,,
 48114,Transport,GAZ-66,Destroyed,Russia,2026-11-04,Donetsk oblast,,,Shattered
+48390,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-11-04,Donetsk oblast,,Rosgvardiya,Cope cage
 47995,Rocket and missile artillery,122mm launcher based on Ural-4320 (for 9K55 'Grad-1'),Destroyed,Russia,2026-11-05,"Kazinka, Valuyki raion","50.250209,37.819461",,"Cope cage, Improvised"
 48022,Transport,KamAZ-65117,Destroyed,Russia,2026-11-05,"Luhansk, Luhansk raion","48.522191,39.382963",,"Cope cage, Loitering"
 48024,Transport,UAZ-39094 'Fermer',Destroyed,Russia,2026-11-06,Kursk oblast,,83rd Separate Guards Air Assault Brigade,Jammer
@@ -23940,6 +23941,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48282,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-21,"Kamianka, Kupiansk raion","49.98322,37.76877",,"Cope cage, Turtle, Additional armour, Hedgehog"
 48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Loitering, Underwater"
 48317,Transport,KrAZ-255B,Destroyed,Russia,2026-11-22,"Novoekonomichne, Pokrovsk raion","48.343980,37.313566",,"Shattered, Flipped"
+48387,Transport,Ural-4320,Destroyed,Russia,2026-11-22,,,,"Z, Cope cage, Flipped, ◇"
 48291,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2026-11-23,"Chuhuiv raion, Kharkiv oblast",,,"Cope cage, Jammer, Hedgehog"
 48295,Tanks,T-72B(1),Destroyed,Russia,2026-11-23,Donetsk oblast,,,Cope cage
 48297,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-11-25,"Matiasheve, Pokrovsk raion","48.408456,37.050170",,"Cope cage, Jammer, Additional armour"
@@ -23957,5 +23959,8 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48342,Infantry mobility vehicles,KamAZ-53949 'Feniks',Destroyed,Russia,2026-11-30,"Babka, Valuyki raion","50.143873,37.821321",,
 48364,Transport,KamAZ 4x4,Destroyed,Russia,2026-11-30,"Zabolotovka, Glushkovo raion","51.34673,34.39667",,Cope cage
 48341,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-01,"Dachne (Novopavlivka hromada), Synelnykove raion","48.083015,36.812665",,"Cope cage, Additional armour"
+48394,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-02,Donetsk oblast,,,
 48357,Transport,ATS-59G artillery tractor,Destroyed,Russia,2026-12-03,"Polohy raion, Zaporizhzhia oblast",,,"Cope cage, Hedgehog"
 48360,"Radars, jammers",R-378A 'Tobol' jamming station (for R-330 'Mandat'),Destroyed,Russia,2026-12-03,Crimea,,,KUNG
+48391,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-04,Belgorod oblast,,,"Cope cage, Additional armour"
+48392,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-05,Kursk oblast,,,"Cope cage, Additional armour"
