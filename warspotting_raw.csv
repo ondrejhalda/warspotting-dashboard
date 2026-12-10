@@ -23944,6 +23944,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48387,Transport,Ural-4320,Destroyed,Russia,2026-11-22,,,,"Z, Cope cage, Flipped, ◇"
 48291,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2026-11-23,"Chuhuiv raion, Kharkiv oblast",,,"Cope cage, Jammer, Hedgehog"
 48295,Tanks,T-72B(1),Destroyed,Russia,2026-11-23,Donetsk oblast,,,Cope cage
+48335,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-11-24,"Siverskodonetsk raion, Luhansk oblast",,,"Cope cage, Additional armour"
 48297,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-11-25,"Matiasheve, Pokrovsk raion","48.408456,37.050170",,"Cope cage, Jammer, Additional armour"
 48298,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2026-11-25,"Dobropillia (Kryvorizhzhia hromada), Pokrovsk raion","48.414155,37.047026",,"Cope cage, Additional armour"
 48300,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-25,"Malynivka, Pokrovsk raion","48.332116,37.385791",,"Turretless, Cope cage, Expanded cabin, Additional armour"
