@@ -23916,7 +23916,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48123,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-11,"Stepove (Rozdol hromada), Vasylivka raion","47.422484,35.606436",,
 48124,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-11,"Stepove (Rozdol hromada), Vasylivka raion","47.425233,35.606471",299th Air Assault Regiment,"Cope cage, ∆, ▲, Additional armour"
 48144,"Radars, jammers",1L119 'Nebo-SVU' multi-functional radar,Damaged,Russia,2026-11-11,"Mishino, Kingisepp raion","59.728732,28.495323",,Loitering
-48141,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-12,"Svatove raion, Luhansk oblast",,,"Cope cage, Jammer"
+48141,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-12,"Kuzemivka, Svatove raion","49.543185,37.964231",,"Cope cage, Jammer"
 48171,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-11-13,"Dobropillia, Pokrovsk raion",,,Cope cage
 48170,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-15,"Siverskodonetsk raion, Luhansk oblast",,,
 48254,Transport,KamAZ 6x6,Destroyed,Russia,2026-11-15,South Ukraine,,,"Cope cage, Loitering"
@@ -23948,6 +23948,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48297,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-11-25,"Matiasheve, Pokrovsk raion","48.408456,37.050170",,"Cope cage, Jammer, Additional armour"
 48298,Infantry fighting vehicles,BTR-82A(M),Destroyed,Russia,2026-11-25,"Dobropillia (Kryvorizhzhia hromada), Pokrovsk raion","48.414155,37.047026",,"Cope cage, Additional armour"
 48300,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-25,"Malynivka, Pokrovsk raion","48.332116,37.385791",,"Turretless, Cope cage, Expanded cabin, Additional armour"
+48446,Transport,KamAZ-65117,Destroyed,Russia,2026-11-25,South Ukraine,,,Loitering
 48304,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-11-26,"Pisky, Kupiansk raion","49.979767,37.900627",,"Turretless, Shattered, Cope cage, Additional armour"
 48309,Anti-aircraft systems,72V6 combat vehicle (for 96K6 'Pantsir-S1'),Destroyed,Russia,2026-11-27,,,,"Turretless, Shattered, Loitering"
 48311,Transport,KrAZ-255-based vehicle,Destroyed,Russia,2026-11-27,"Leninskii, Shebekino raion","50.357303,37.103476",,Improvised
@@ -23965,4 +23966,11 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48360,"Radars, jammers",R-378A 'Tobol' jamming station (for R-330 'Mandat'),Destroyed,Russia,2026-12-03,Crimea,,,KUNG
 48391,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-04,Belgorod oblast,,,"Cope cage, Additional armour"
 48392,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-05,Kursk oblast,,,"Cope cage, Additional armour"
+48439,Transport,ZiL-131,Destroyed,Russia,2026-12-05,,,,KUNG
+48440,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-05,,,,
 48396,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-08,,,205th Separate Motor Rifle Brigade,
+48437,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-08,"Polohy raion, Zaporizhzhia oblast",,,Jammer
+48438,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-12-08,"Polohy raion, Zaporizhzhia oblast",,,
+48433,"Command posts, communication",1V14(M) artillery command vehicle (for 1V12(M) 'Mashina-S'/'Faltset' fire control system),Destroyed,Russia,2026-12-09,"Kupiansk raion, Kharkiv oblast",,,
+48435,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-11,Donetsk oblast,,Moskva (ex-Western) Military District,
+48436,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-11,Donetsk oblast,,,
