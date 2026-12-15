@@ -23941,9 +23941,10 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48256,Anti-aircraft systems,72V6 combat vehicle (for 96K6 'Pantsir-S1'),Destroyed,Russia,2026-11-21,Donetsk oblast,,,Cope cage
 48260,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-11-21,"Svatove raion, Luhansk oblast",,,Jammer
 48282,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-21,"Kamianka, Kupiansk raion","49.98322,37.76877",,"Cope cage, Turtle, Additional armour, Hedgehog"
-48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Underwater, Loitering"
+48252,Vessels,Project 20380 'Steregushchiy' class corvette,Destroyed,Russia,2026-11-22,"Benghazi, Benghazi popularate","32.122914,20.050537",30th Surface Ship Division,"Loitering, Underwater"
 48317,Transport,KrAZ-255B,Destroyed,Russia,2026-11-22,"Novoekonomichne, Pokrovsk raion","48.343980,37.313566",,"Shattered, Flipped"
 48387,Transport,Ural-4320,Destroyed,Russia,2026-11-22,,,,"Z, Cope cage, Flipped, ◇"
+48472,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-11-22,"Korenevo raion, Kursk oblast",,,"Cope cage, Additional armour"
 48291,Infantry fighting vehicles,BMP-1(P),Destroyed,Russia,2026-11-23,"Chuhuiv raion, Kharkiv oblast",,,"Cope cage, Jammer, Hedgehog"
 48295,Tanks,T-72B(1),Destroyed,Russia,2026-11-23,Donetsk oblast,,,Cope cage
 48335,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-11-24,"Siverskodonetsk raion, Luhansk oblast",,,"Cope cage, Additional armour"
@@ -23976,3 +23977,13 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48433,"Command posts, communication",1V14(M) artillery command vehicle (for 1V12(M) 'Mashina-S'/'Faltset' fire control system),Destroyed,Russia,2026-12-09,"Kupiansk raion, Kharkiv oblast",,,
 48435,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-11,Donetsk oblast,,Moskva (ex-Western) Military District,
 48436,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-11,Donetsk oblast,,,
+48455,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2026-12-13,"Myrne (Kryvorizhzhia hromada), Pokrovsk raion","48.361046,37.019198",,Turtle
+48456,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-13,"Myrne (Kryvorizhzhia hromada), Pokrovsk raion",,,"Cope cage, Jammer, Hedgehog"
+48457,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2026-12-13,"Matiasheve, Pokrovsk raion","48.396616,37.054774",,
+48470,Transport,GAZ-66,Destroyed,Russia,2026-12-13,"Bakhmut raion, Donetsk oblast",,,
+48458,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-14,"Pokrovsk raion, Donetsk oblast",,,"Mine plow/roller, Cope cage, Jammer, Additional armour"
+48459,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-14,"Pokrovsk raion, Donetsk oblast",,Central Military District,"O, Cope cage, ☐, Additional armour"
+48460,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-12-14,"Belgorod raion, Belgorod oblast",,,"Cope cage, Jammer, Additional armour"
+48461,Infantry fighting vehicles,MT-LBu,Destroyed,Russia,2026-12-14,"Kramatorsk raion, Donetsk oblast",,,"Cope cage, Jammer, Hedgehog"
+48462,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-12-14,"Kramatorsk raion, Donetsk oblast",,,
+48463,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-12-14,"Siverskodonetsk raion, Luhansk oblast",,,
