@@ -23907,6 +23907,9 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48030,Self-propelled artillery,122mm 2S1 'Gvozdika',Destroyed,Russia,2026-11-07,Kursk oblast,,,Cope cage
 48118,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-07,Donetsk oblast,,,
 48287,Transport,KamAZ*,Destroyed,Russia,2026-11-07,Donetsk oblast,,,
+48492,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,2026-11-07,"Siverskodonetsk raion, Luhansk oblast",,,
+48493,Towed artillery,Unknown towed artillery,Destroyed,Russia,2026-11-07,"Siverskodonetsk raion, Luhansk oblast",,,
+48494,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-11-07,"Siverskodonetsk raion, Luhansk oblast",,,
 48495,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-11-07,"Siverskodonetsk raion, Luhansk oblast",,,
 48496,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,2026-11-07,"Siverskodonetsk raion, Luhansk oblast",,,
 48080,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-08,"Vasylivka raion, Zaporizhzhia oblast",,,
