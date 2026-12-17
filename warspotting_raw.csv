@@ -23922,8 +23922,8 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48332,Transport,ZiL-131,Destroyed,Russia,2026-11-10,,,,"Cope cage, Jammer"
 48123,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-11,"Stepove (Rozdol hromada), Vasylivka raion","47.422484,35.606436",,
 48124,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-11,"Stepove (Rozdol hromada), Vasylivka raion","47.425233,35.606471",299th Air Assault Regiment,"Cope cage, ∆, ▲, Additional armour"
+48141,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-11,"Kuzemivka, Svatove raion","49.543185,37.964231",,"Z, Cope cage, Jammer"
 48144,"Radars, jammers",1L119 'Nebo-SVU' multi-functional radar,Damaged,Russia,2026-11-11,"Mishino, Kingisepp raion","59.728732,28.495323",,Loitering
-48141,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-12,"Kuzemivka, Svatove raion","49.543185,37.964231",,"Cope cage, Jammer"
 48171,Infantry fighting vehicles,BMP-2 675-sb3KDZ,Destroyed,Russia,2026-11-13,"Dobropillia, Pokrovsk raion",,,Cope cage
 48170,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-15,"Siverskodonetsk raion, Luhansk oblast",,,
 48254,Transport,KamAZ 6x6,Destroyed,Russia,2026-11-15,South Ukraine,,,"Cope cage, Loitering"
@@ -23941,6 +23941,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48241,Engineering,PTS(-M) tracked amphibious transport,Destroyed,Russia,2026-11-19,"Bochkove, Chuhuiv raion","50.319706,37.132762",,
 48247,Infantry fighting vehicles,BMP-2(K),Abandoned,Russia,2026-11-19,"Polohy raion, Zaporizhzhia oblast",,,"Cope cage, Damaged, Jammer, Additional armour"
 48248,Transport,KamAZ 6x6,Destroyed,Russia,2026-11-19,Luhansk oblast,,,"Cope cage, Additional armour"
+48526,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,2026-11-19,"Myrnohrad, Pokrovsk raion","48.297752,37.262958",,
 48294,Infantry fighting vehicles,BMP-1 or -2,Destroyed,Russia,2026-11-20,"Kamianka, Kupiansk raion",,,"Cope cage, Hedgehog"
 48255,Transport,'Federal-42591',Destroyed,Russia,2026-11-21,"Krasnyi Derkul, Shchastia raion","48.872469,39.813808",Rosgvardiya,"Cope cage, Loitering, Jammer, Additional armour"
 48256,Anti-aircraft systems,72V6 combat vehicle (for 96K6 'Pantsir-S1'),Destroyed,Russia,2026-11-21,Donetsk oblast,,,Cope cage
@@ -23991,8 +23992,9 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48458,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-14,"Pokrovsk raion, Donetsk oblast",,,"Mine plow/roller, Cope cage, Jammer, Additional armour"
 48459,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-14,"Pokrovsk raion, Donetsk oblast",,Central Military District,"O, Cope cage, ☐, Additional armour"
 48460,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-12-14,"Belgorod raion, Belgorod oblast",,,"Cope cage, Jammer, Additional armour"
-48461,Infantry fighting vehicles,MT-LBu,Destroyed,Russia,2026-12-14,"Stupochky, Kramatorsk raion","48.527760,37.888886",,"Cope cage, Jammer, Hedgehog"
-48462,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-12-14,"Stupochky, Kramatorsk raion","48.527760,37.888886",,
+48461,Infantry fighting vehicles,MT-LBu,Destroyed,Russia,2026-12-14,"Klishchiivka, Bakhmut raion","48.527760,37.888886",,"Cope cage, Jammer, Hedgehog"
+48462,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-12-14,"Klishchiivka, Bakhmut raion","48.527760,37.888886",,
 48463,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,2026-12-14,"Siverskodonetsk raion, Luhansk oblast",,,
 48474,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-12-15,"Zhuravka, Sumy raion","51.217966,34.984930",,"Cope cage, Additional armour"
 48476,Rocket and missile artillery,122mm 2B5 BM-21 (for 9K51 'Grad'),Destroyed,Russia,2026-12-15,"Bakhmut, Bakhmut raion","48.574091,37.960636",,Additional armour
+48525,Tanks,T-62M Obr. 2022,Destroyed,Russia,2026-12-16,"Pokrovsk raion, Donetsk oblast",,,Cope cage
