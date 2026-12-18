@@ -23998,3 +23998,4 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48474,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-12-15,"Zhuravka, Sumy raion","51.217966,34.984930",,"Cope cage, Additional armour"
 48476,Rocket and missile artillery,122mm 2B5 BM-21 (for 9K51 'Grad'),Destroyed,Russia,2026-12-15,"Bakhmut, Bakhmut raion","48.574091,37.960636",,Additional armour
 48525,Tanks,T-62M Obr. 2022,Destroyed,Russia,2026-12-16,"Pokrovsk raion, Donetsk oblast",,,Cope cage
+48532,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-12-17,"Nikolaevo-Darino, Sudzha raion","51.231254,34.964758",,"Jammer, Additional armour"

@@ -1,9 +1,9 @@
 {
-  "raw_records": 23999,
-  "analytical_records": 23999,
+  "raw_records": 24000,
+  "analytical_records": 24000,
   "excluded_lost_by": 0,
   "excluded_ids": [],
-  "last_update": "2026-12-17 12:45:24",
+  "last_update": "2026-12-18 12:23:03",
   "equipment_categories": 18,
   "weekly_rows": 2690,
   "new_equipment_categories": [],
