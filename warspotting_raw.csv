@@ -23920,6 +23920,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48079,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-11-10,Kharkiv oblast,,,
 48172,Airplanes,Il-76 transport aircraft,Damaged,Russia,2026-11-10,"123rd Aviation Repair Plant, Staraya Russa","57.968237,31.382454",,Loitering
 48332,Transport,ZiL-131,Destroyed,Russia,2026-11-10,,,,"Cope cage, Jammer"
+48543,Transport,UAZ Patriot jeep,Destroyed,Russia,2026-11-10,,,Southern Military District,
 48123,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-11,"Stepove (Rozdol hromada), Vasylivka raion","47.422484,35.606436",,
 48124,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-11,"Stepove (Rozdol hromada), Vasylivka raion","47.425233,35.606471",299th Air Assault Regiment,"Cope cage, ∆, ▲, Additional armour"
 48141,Rocket and missile artillery,122mm 2B17 BM-21-1 (for 9K51 'Grad'),Destroyed,Russia,2026-11-11,"Kuzemivka, Svatove raion","49.543185,37.964231",,"Z, Cope cage, Jammer"
@@ -23928,6 +23929,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48170,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-15,"Siverskodonetsk raion, Luhansk oblast",,,
 48254,Transport,KamAZ 6x6,Destroyed,Russia,2026-11-15,South Ukraine,,,"Cope cage, Loitering"
 48361,Tanks,T-80BV,Destroyed,Russia,2026-11-15,,,,"Turretless, Shattered, V"
+48547,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-15,,,,
 48168,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-16,"Novopetrovka, Valuyki raion","50.138490,37.742845",,"Cope cage, ◇, ✕, Additional armour, Hedgehog"
 48169,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,2026-11-16,"Novopetrovka, Valuyki raion","50.138490,37.742845",,Additional armour
 48191,Tanks,T-72B3 Obr. 2022,Destroyed,Russia,2026-11-16,,,,Cope cage
@@ -23998,4 +24000,4 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48474,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-12-15,"Zhuravka, Sumy raion","51.217966,34.984930",,"Cope cage, Additional armour"
 48476,Rocket and missile artillery,122mm 2B5 BM-21 (for 9K51 'Grad'),Destroyed,Russia,2026-12-15,"Bakhmut, Bakhmut raion","48.574091,37.960636",,Additional armour
 48525,Tanks,T-62M Obr. 2022,Destroyed,Russia,2026-12-16,"Pokrovsk raion, Donetsk oblast",,,Cope cage
-48532,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-12-17,"Nikolaevo-Darino, Sudzha raion","51.231254,34.964758",,"Jammer, Additional armour"
+48534,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-18,"Siverskodonetsk raion, Luhansk oblast",,,"Cope cage, Additional armour"

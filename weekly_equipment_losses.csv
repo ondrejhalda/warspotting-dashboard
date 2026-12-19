@@ -2660,7 +2660,7 @@ week,type,losses
 2026-11-09,Rocket and missile artillery,2
 2026-11-09,Self-propelled artillery,1
 2026-11-09,Tanks,1
-2026-11-09,Transport,6
+2026-11-09,Transport,8
 2026-11-16,Anti-aircraft systems,1
 2026-11-16,Engineering,2
 2026-11-16,Infantry fighting vehicles,7
@@ -2684,8 +2684,9 @@ week,type,losses
 2026-12-07,"Command posts, communication",1
 2026-12-07,Infantry fighting vehicles,6
 2026-12-07,Transport,5
-2026-12-14,Infantry fighting vehicles,5
+2026-12-14,Infantry fighting vehicles,4
 2026-12-14,Infantry mobility vehicles,1
 2026-12-14,Rocket and missile artillery,1
+2026-12-14,Self-propelled artillery,1
 2026-12-14,Tanks,1
 2026-12-14,Towed artillery,2
