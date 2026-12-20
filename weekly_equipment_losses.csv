@@ -1943,7 +1943,7 @@ week,type,losses
 2025-05-05,"Ambulances, medical vehicles",1
 2025-05-05,Anti-aircraft systems,2
 2025-05-05,Drones,6
-2025-05-05,Infantry fighting vehicles,30
+2025-05-05,Infantry fighting vehicles,32
 2025-05-05,Rocket and missile artillery,2
 2025-05-05,Self-propelled artillery,4
 2025-05-05,Tanks,8
@@ -2254,7 +2254,7 @@ week,type,losses
 2025-12-22,Infantry fighting vehicles,30
 2025-12-22,Other,4
 2025-12-22,Rocket and missile artillery,4
-2025-12-22,Tanks,17
+2025-12-22,Tanks,16
 2025-12-22,Towed artillery,2
 2025-12-22,Transport,12
 2025-12-29,Airplanes,2
@@ -2287,7 +2287,7 @@ week,type,losses
 2026-01-19,Other,6
 2026-01-19,"Radars, jammers",1
 2026-01-19,Rocket and missile artillery,1
-2026-01-19,Tanks,4
+2026-01-19,Tanks,5
 2026-01-19,Transport,12
 2026-01-26,Airplanes,1
 2026-01-26,Infantry fighting vehicles,3
@@ -2488,6 +2488,7 @@ week,type,losses
 2026-06-29,Other,3
 2026-06-29,Rocket and missile artillery,1
 2026-06-29,Self-propelled artillery,3
+2026-06-29,Tanks,1
 2026-06-29,Towed artillery,7
 2026-06-29,Transport,17
 2026-07-06,Airplanes,1
@@ -2616,7 +2617,7 @@ week,type,losses
 2026-09-28,Other,1
 2026-09-28,Self-propelled artillery,1
 2026-09-28,Tanks,1
-2026-09-28,Towed artillery,1
+2026-09-28,Towed artillery,4
 2026-09-28,Transport,6
 2026-10-05,Infantry fighting vehicles,2
 2026-10-05,Infantry mobility vehicles,1
@@ -2634,9 +2635,9 @@ week,type,losses
 2026-10-19,Infantry fighting vehicles,1
 2026-10-19,Infantry mobility vehicles,1
 2026-10-19,Rocket and missile artillery,1
-2026-10-19,Self-propelled artillery,2
+2026-10-19,Self-propelled artillery,3
 2026-10-19,Tanks,1
-2026-10-19,Towed artillery,4
+2026-10-19,Towed artillery,3
 2026-10-19,Transport,16
 2026-10-26,Airplanes,3
 2026-10-26,Anti-aircraft systems,2
@@ -2653,7 +2654,7 @@ week,type,losses
 2026-11-02,Self-propelled artillery,1
 2026-11-02,Tanks,2
 2026-11-02,Towed artillery,5
-2026-11-02,Transport,14
+2026-11-02,Transport,15
 2026-11-09,Airplanes,1
 2026-11-09,Infantry fighting vehicles,1
 2026-11-09,"Radars, jammers",1

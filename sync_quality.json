@@ -1,25 +1,27 @@
 {
-  "source_all_records": 23980,
-  "source_records_in_scope": 23977,
-  "raw_records_before_sync": 23975,
-  "raw_records_after_sync": 23977,
+  "source_all_records": 24013,
+  "source_records_in_scope": 24010,
+  "raw_records_before_sync": 24003,
+  "raw_records_after_sync": 24010,
   "missing_source_ids": [
-    22308,
-    48402,
-    48403
+    48486,
+    48487,
+    48488,
+    48521,
+    48522,
+    48533,
+    48541
   ],
-  "extra_local_ids": [
-    38984
-  ],
-  "missing_source_count": 3,
-  "extra_local_count": 1,
-  "sync_difference_before": 2,
+  "extra_local_ids": [],
+  "missing_source_count": 7,
+  "extra_local_count": 0,
+  "sync_difference_before": 7,
   "sync_difference_after": 0,
-  "source_max_id": 48446,
-  "raw_max_id_before": 48446,
-  "raw_max_id_after": 48446,
-  "last_date_in_source_scope": "2026-12-11",
+  "source_max_id": 48552,
+  "raw_max_id_before": 48552,
+  "raw_max_id_after": 48552,
+  "last_date_in_source_scope": "2026-12-18",
   "validation_status": "SYNCED",
   "validation_detail": "Source reconciliation applied",
-  "last_update": "2026-12-13 22:56:46"
+  "last_update": "2026-12-20 13:21:03"
 }
