@@ -23980,6 +23980,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48364,Transport,KamAZ 4x4,Destroyed,Russia,2026-11-30,"Zabolotovka, Glushkovo raion","51.34673,34.39667",,Cope cage
 48341,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-01,"Dachne (Novopavlivka hromada), Synelnykove raion","48.083015,36.812665",,"Cope cage, Additional armour"
 48394,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-02,Donetsk oblast,,,
+48575,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,2026-12-02,"Siverskodonetsk raion, Luhansk oblast",,,
 48357,Transport,ATS-59G artillery tractor,Destroyed,Russia,2026-12-03,"Polohy raion, Zaporizhzhia oblast",,,"Cope cage, Hedgehog"
 48360,"Radars, jammers",R-378A 'Tobol' jamming station (for R-330 'Mandat'),Destroyed,Russia,2026-12-03,Crimea,,,KUNG
 48391,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-04,Belgorod oblast,,,"Cope cage, Additional armour"
@@ -24009,7 +24010,9 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48474,Infantry fighting vehicles,BTR-80,Destroyed,Russia,2026-12-15,"Zhuravka, Sumy raion","51.217966,34.984930",,"Cope cage, Additional armour"
 48476,Rocket and missile artillery,122mm 2B5 BM-21 (for 9K51 'Grad'),Destroyed,Russia,2026-12-15,"Bakhmut, Bakhmut raion","48.574091,37.960636",,Additional armour
 48525,Tanks,T-62M Obr. 2022,Destroyed,Russia,2026-12-16,"Pokrovsk raion, Donetsk oblast",,,Cope cage
+48578,Transport,KamAZ-65117,Destroyed,Russia,2026-12-16,,,,
 48534,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,2026-12-18,"Siverskodonetsk raion, Luhansk oblast",,,"Cope cage, Additional armour"
+48577,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2026-12-19,,,,"Cope cage, Jammer, Additional armour"
 48554,Transport,Ural-4320,Destroyed,Russia,2026-12-20,"Zamoste, Grayvoron raion","50.503392,35.648304",,
 48555,Transport,Ural-43206,Destroyed,Russia,2026-12-20,"Svatove raion, Luhansk oblast",,,"Cope cage, Jammer"
-48556,Tanks,T-80U,Destroyed,Russia,2026-12-20,"Svatove raion, Luhansk oblast",,4th Guards Tank Division,Turtle
+48556,Tanks,T-80U,Destroyed,Russia,2026-12-20,"Stelmakhivka, Svatove raion","49.468078,37.902188",4th Guards Tank Division,Turtle
