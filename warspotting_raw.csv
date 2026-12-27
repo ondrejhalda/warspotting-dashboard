@@ -24018,3 +24018,5 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48577,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2026-12-19,,,,"Cope cage, Jammer, Additional armour"
 48585,Transport,KamAZ 6x6,Destroyed,Russia,2026-12-19,South Ukraine,,,Loitering
 48554,Transport,Ural-4320,Destroyed,Russia,2026-12-20,"Zamoste, Grayvoron raion","50.503392,35.648304",,
+48619,Transport,KamAZ 6x6,Destroyed,Russia,2026-12-24,,,,
+48614,Transport,Ural-63706-0122 'Tornado-U',Destroyed,Russia,2026-12-27,"Borki, Valuyki raion","50.157543,37.889488",,
