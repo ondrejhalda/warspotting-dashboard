@@ -23991,6 +23991,8 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48313,Transport,ZiL-131,Destroyed,Russia,2026-11-27,"Svatove raion, Luhansk oblast",,,"KUNG, Expanded cabin"
 48346,Rocket and missile artillery,220mm 9P140 BM-27 (for 9K57 'Uragan'),Destroyed,Russia,2026-11-27,"Zavitne Bazhannia, Volnovakha raion","47.732767,36.829936",,"Cope cage, Loitering"
 48327,Infantry mobility vehicles,STS 'Sarmat-3',Destroyed,Russia,2026-11-28,"Vasylivka raion, Zaporizhzhia oblast",,VDV (Russian Airborne Forces),
+48624,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-29,"Polohy raion, Zaporizhzhia oblast",,,Cope cage
+48625,Transport,GAZ-66,Destroyed,Russia,2026-11-29,"Polohy raion, Zaporizhzhia oblast",,,
 48328,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-11-30,"Svatove raion, Luhansk oblast",,,"Cope cage, Jammer"
 48329,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-30,"Kramatorsk raion, Donetsk oblast",,,Cope cage
 48342,Infantry mobility vehicles,KamAZ-53949 'Feniks',Destroyed,Russia,2026-11-30,"Babka, Valuyki raion","50.143873,37.821321",,
@@ -24035,10 +24037,19 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48577,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,2026-12-19,,,,"Cope cage, Jammer, Additional armour"
 48585,Transport,KamAZ 6x6,Destroyed,Russia,2026-12-19,South Ukraine,,,Loitering
 48554,Transport,Ural-4320,Destroyed,Russia,2026-12-20,"Zamoste, Grayvoron raion","50.503392,35.648304",,
+48626,Tanks,T-72B3 Obr. 2022,Destroyed,Russia,2026-12-20,"Shebekino raion, Belgorod oblast",,,"Cope cage, Additional armour"
+48670,Tanks,Unknown tank,Abandoned,Russia,2026-12-21,"Robotyne, Polohy raion","47.457293,35.820001",,Mine plow/roller
+48671,Infantry mobility vehicles,AMN-590951 'VPK-Ural',Abandoned,Russia,2026-12-21,"Robotyne, Polohy raion","47.457304,35.819883",,"Cope cage, ∆, ▲"
 48634,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-22,"Zelene, Polohy raion","47.689690,36.211131",,"Expanded cabin, Additional armour"
 48627,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-12-23,Kursk oblast,,,"Cope cage, Additional armour"
 48628,Other,Unknown vehicle,Destroyed,Russia,2026-12-23,Kursk oblast,,,"Cope cage, Hedgehog"
-48639,Infantry fighting vehicles,Unknown IFV,Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion",,,"Jammer, Turtle, Hedgehog"
+48639,Tanks,Unknown tank,Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion",,,"Mine plow/roller, Jammer, Turtle, Hedgehog"
+48640,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-12-23,"Novodanylivka, Polohy raion","47.500429,35.871128",,Cope cage
+48641,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-12-23,"Novodanylivka, Polohy raion","47.499624,35.871172",,"Cope cage, Jammer"
+48646,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion",,,Cope cage
+48650,Tanks,Unknown tank,Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion",,,"Loitering, Turtle, Hedgehog"
+48653,Tanks,T-80*,Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion",,,"Mine plow/roller, Loitering, Jammer, Turtle, Hedgehog"
+48665,Infantry mobility vehicles,AMN-590951 'VPK-Ural',Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion","47.457308,35.820092",,"Cope cage, ∆, ▲, Additional armour"
 48619,Transport,KamAZ 6x6,Destroyed,Russia,2026-12-24,,,,
 48620,Anti-aircraft systems,2A6 ZSU-23-4 'Shilka',Destroyed,Russia,2026-12-24,"Siverskodonetsk raion, Luhansk oblast",,,
 48614,Transport,Ural-63706-0122 'Tornado-U',Destroyed,Russia,2026-12-27,"Borki, Valuyki raion","50.157543,37.889488",,
