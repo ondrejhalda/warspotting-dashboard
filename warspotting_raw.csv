@@ -23997,6 +23997,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48329,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-11-30,"Kramatorsk raion, Donetsk oblast",,,Cope cage
 48342,Infantry mobility vehicles,KamAZ-53949 'Feniks',Destroyed,Russia,2026-11-30,"Babka, Valuyki raion","50.143873,37.821321",,
 48364,Transport,KamAZ 4x4,Destroyed,Russia,2026-11-30,"Zabolotovka, Glushkovo raion","51.34673,34.39667",,Cope cage
+48710,Transport,UAZ-3303 'Golovastik',Destroyed,Russia,2026-11-30,"Siverskodonetsk raion, Luhansk oblast",,Southern Military District,Jammer
 48341,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-01,"Dachne (Novopavlivka hromada), Synelnykove raion","48.083015,36.812665",,"Cope cage, Additional armour"
 48394,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-02,Donetsk oblast,,,
 48575,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,2026-12-02,"Siverskodonetsk raion, Luhansk oblast",,,
@@ -24059,3 +24060,4 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48623,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-27,"Polohy raion, Zaporizhzhia oblast",,,
 48630,Rocket and missile artillery,220mm 9P140-1 combat vehicle (for 9K57-1 'Uragan-1'),Destroyed,Russia,2026-12-28,"Kupiansk raion, Kharkiv oblast",,,"Cope cage, Jammer, Additional armour"
 48691,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,2026-12-29,"Solodka Balka, Polohy raion","47.364443,35.773595",,"Cope cage, Jammer"
+48697,Airplanes,Su-34 strike aircraft,Destroyed,Russia,2026-12-30,"Khanskaya airbase, Adygea","44.679387,40.030629",,
