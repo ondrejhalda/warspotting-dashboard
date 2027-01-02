@@ -24045,7 +24045,7 @@ id,type,model,status,lost_by,date,nearest_location,geo,unit,tags
 48634,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,2026-12-22,"Zelene, Polohy raion","47.689690,36.211131",,"Expanded cabin, Additional armour"
 48627,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-12-23,Kursk oblast,,,"Cope cage, Additional armour"
 48628,Other,Unknown vehicle,Destroyed,Russia,2026-12-23,Kursk oblast,,,"Cope cage, Hedgehog"
-48639,Tanks,Unknown tank,Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion",,,"Mine plow/roller, Jammer, Turtle, Hedgehog"
+48639,Tanks,Unknown tank,Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion","47.445177,35.825122",,"Mine plow/roller, Jammer, Turtle, Hedgehog"
 48640,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-12-23,"Novodanylivka, Polohy raion","47.500429,35.871128",,Cope cage
 48641,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,2026-12-23,"Novodanylivka, Polohy raion","47.499624,35.871172",,"Cope cage, Jammer"
 48646,Infantry mobility vehicles,ASN-233115 'Tigr-M SpN',Destroyed,Russia,2026-12-23,"Robotyne, Polohy raion","47.478596,35.845310",,Cope cage
